@@ -1,0 +1,13 @@
+"D:\app\IAR\arm\bin\armproc.dll" 
+
+"D:\app\IAR\arm\bin\armjlink2.dll" 
+
+"C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Exe\hello_world.out" 
+
+--plugin="D:\app\IAR\arm\bin\armbat.dll" 
+
+--flash_loader="D:\app\IAR\arm/config/flashloader/ZhiXin/Z20K148MS/Z20K148MS.board" 
+
+
+
+

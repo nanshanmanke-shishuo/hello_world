@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<settings>
+    <Stack>
+        <FillEnabled>0</FillEnabled>
+        <OverflowWarningsEnabled>1</OverflowWarningsEnabled>
+        <WarningThreshold>90</WarningThreshold>
+        <SpWarningsEnabled>1</SpWarningsEnabled>
+        <WarnLogOnly>1</WarnLogOnly>
+        <UseTrigger>1</UseTrigger>
+        <TriggerName>main</TriggerName>
+        <LimitSize>0</LimitSize>
+        <ByteLimit>50</ByteLimit>
+    </Stack>
+    <JLinkDriver>
+        <WatchCond>_ 0</WatchCond>
+        <Watch0>_ 0 "" 0 "" 0 "" 0 "" 0 0 0 0</Watch0>
+        <Watch1>_ 0 "" 0 "" 0 "" 0 "" 0 0 0 0</Watch1>
+        <CStepIntDis>_ 0</CStepIntDis>
+        <LeaveTargetRunning>_ 0</LeaveTargetRunning>
+    </JLinkDriver>
+    <DebugChecksum>
+        <Checksum>3546898097</Checksum>
+    </DebugChecksum>
+    <Exceptions>
+        <StopOnUncaught>_ 0</StopOnUncaught>
+        <StopOnThrow>_ 0</StopOnThrow>
+    </Exceptions>
+    <CodeCoverage>
+        <Enabled>_ 0</Enabled>
+    </CodeCoverage>
+    <Disassembly>
+        <InstrCount>0</InstrCount>
+        <MixedMode>1</MixedMode>
+    </Disassembly>
+    <CallStack>
+        <ShowArgs>0</ShowArgs>
+    </CallStack>
+    <SWOTraceHWSettings>
+        <OverrideDefaultClocks>0</OverrideDefaultClocks>
+        <CpuClock>72000000</CpuClock>
+        <ClockAutoDetect>0</ClockAutoDetect>
+        <ClockWanted>2000000</ClockWanted>
+        <JtagSpeed>2000000</JtagSpeed>
+        <Prescaler>36</Prescaler>
+        <TimeStampPrescIndex>0</TimeStampPrescIndex>
+        <TimeStampPrescData>0</TimeStampPrescData>
+        <PcSampCYCTAP>1</PcSampCYCTAP>
+        <PcSampPOSTCNT>15</PcSampPOSTCNT>
+        <PcSampIndex>0</PcSampIndex>
+        <DataLogMode>0</DataLogMode>
+        <ITMportsEnable>0</ITMportsEnable>
+        <ITMportsTermIO>0</ITMportsTermIO>
+        <ITMportsLogFile>0</ITMportsLogFile>
+        <ITMlogFile>$PROJ_DIR$\ITM.log</ITMlogFile>
+    </SWOTraceHWSettings>
+    <RecentFlashDownload>
+        <Path>D:\keyimage\keyimage.hex</Path>
+    </RecentFlashDownload>
+    <Trace1>
+        <Enabled>0</Enabled>
+        <ShowSource>1</ShowSource>
+    </Trace1>
+    <Trace2>
+        <Enabled>0</Enabled>
+        <ShowSource>0</ShowSource>
+    </Trace2>
+    <SWOTraceWindow>
+        <PcSampling>0</PcSampling>
+        <InterruptLogs>0</InterruptLogs>
+        <ForcedTimeStamps>0</ForcedTimeStamps>
+        <EventCPI>0</EventCPI>
+        <EventEXC>0</EventEXC>
+        <EventFOLD>0</EventFOLD>
+        <EventLSU>0</EventLSU>
+        <EventSLEEP>0</EventSLEEP>
+    </SWOTraceWindow>
+    <PowerLog>
+        <Title_0>I0</Title_0>
+        <Symbol_0>0 4 0</Symbol_0>
+        <LogEnabled>0</LogEnabled>
+        <GraphEnabled>0</GraphEnabled>
+        <ShowTimeLog>1</ShowTimeLog>
+        <LiveEnabled>0</LiveEnabled>
+        <LiveFile>PowerLogLive.log</LiveFile>
+    </PowerLog>
+    <DataLog>
+        <LogEnabled>0</LogEnabled>
+        <GraphEnabled>0</GraphEnabled>
+        <ShowTimeLog>1</ShowTimeLog>
+        <SumEnabled>0</SumEnabled>
+        <ShowTimeSum>1</ShowTimeSum>
+    </DataLog>
+    <InterruptLog>
+        <LogEnabled>0</LogEnabled>
+        <GraphEnabled>0</GraphEnabled>
+        <ShowTimeLog>1</ShowTimeLog>
+        <SumEnabled>0</SumEnabled>
+        <ShowTimeSum>1</ShowTimeSum>
+        <SumSortOrder>0</SumSortOrder>
+    </InterruptLog>
+    <EventLog>
+        <Title_0>Ch3</Title_0>
+        <Symbol_0>0 0 1</Symbol_0>
+        <Title_1>Ch2</Title_1>
+        <Symbol_1>0 0 1</Symbol_1>
+        <Title_2>Ch1</Title_2>
+        <Symbol_2>0 0 1</Symbol_2>
+        <Title_3>Ch0</Title_3>
+        <Symbol_3>0 0 1</Symbol_3>
+        <LogEnabled>0</LogEnabled>
+        <GraphEnabled>0</GraphEnabled>
+        <ShowTimeLog>1</ShowTimeLog>
+        <SumEnabled>0</SumEnabled>
+        <ShowTimeSum>1</ShowTimeSum>
+        <SumSortOrder>0</SumSortOrder>
+    </EventLog>
+    <DisassembleMode>
+        <mode>0</mode>
+    </DisassembleMode>
+    <Breakpoints2>
+        <Bp0>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.415.5" 0 0 1 "" 0 "" 0</Bp0>
+        <Bp1>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.415.5" 0 0 1 "" 0 "" 0</Bp1>
+        <Bp2>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Aes_Drv.c}.513.9" 0 0 1 "" 0 "" 0</Bp2>
+        <Bp3>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.415.5" 0 0 1 "" 0 "" 0</Bp3>
+        <Bp4>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.415.5" 0 0 1 "" 0 "" 0</Bp4>
+        <Bp5>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.415.5" 0 0 1 "" 0 "" 0</Bp5>
+        <Bp6>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\crypto.c}.438.5" 0 0 1 "" 0 "" 0</Bp6>
+        <Bp7>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\crypto.c}.395.9" 0 0 1 "" 0 "" 0</Bp7>
+        <Bp8>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.415.5" 0 0 1 "" 0 "" 0</Bp8>
+        <Bp9>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.415.5" 0 0 1 "" 0 "" 0</Bp9>
+        <Bp10>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.415.5" 0 0 1 "" 0 "" 0</Bp10>
+        <Bp11>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.63.5" 0 0 1 "" 0 "" 0</Bp11>
+        <Bp12>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.164.5" 0 0 1 "" 0 "" 0</Bp12>
+        <Bp13>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.172.9" 0 0 1 "" 0 "" 0</Bp13>
+        <Bp14>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.166.5" 0 0 1 "" 0 "" 0</Bp14>
+        <Bp15>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.0.1" 0 0 1 "" 0 "" 0</Bp15>
+        <Bp16>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\crypto.c}.593.5" 0 0 1 "" 0 "" 0</Bp16>
+        <Bp17>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\crypto.c}.616.5" 0 0 1 "" 0 "" 0</Bp17>
+        <Bp18>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\crypto.c}.619.5" 0 0 1 "" 0 "" 0</Bp18>
+        <Bp19>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\crypto.c}.625.5" 0 0 1 "" 0 "" 0</Bp19>
+        <Bp20>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.0.1" 0 0 1 "" 0 "" 0</Bp20>
+        <Bp21>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\zhx_key_inject.c}.0.1" 0 0 1 "" 0 "" 0</Bp21>
+        <Bp22>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\zhx_key_inject.c}.0.1" 0 0 1 "" 0 "" 0</Bp22>
+        <Bp23>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.0.1" 0 0 1 "" 0 "" 0</Bp23>
+        <Bp24>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\zhx_key_inject.c}.0.1" 0 0 1 "" 0 "" 0</Bp24>
+        <Bp25>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\zhx_key_inject.c}.0.1" 0 0 1 "" 0 "" 0</Bp25>
+        <Bp26>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.218.5" 0 0 1 "" 0 "" 0</Bp26>
+        <Bp27>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.220.5" 0 0 1 "" 0 "" 0</Bp27>
+        <Bp28>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.222.5" 0 0 1 "" 0 "" 0</Bp28>
+        <Bp29>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.226.5" 0 0 1 "" 0 "" 0</Bp29>
+        <Bp30>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.237.5" 0 0 1 "" 0 "" 0</Bp30>
+        <Bp31>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.486.12" 0 0 1 "" 0 "" 0</Bp31>
+        <Bp32>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.493.5" 0 0 1 "" 0 "" 0</Bp32>
+        <Bp33>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.418.5" 0 0 1 "" 0 "" 0</Bp33>
+        <Bp34>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.421.5" 0 0 1 "" 0 "" 0</Bp34>
+        <Bp35>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.462.5" 0 0 1 "" 0 "" 0</Bp35>
+        <Bp36>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.899.18" 0 0 1 "" 0 "" 0</Bp36>
+        <Bp37>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.899.18" 0 0 1 "" 0 "" 0</Bp37>
+        <Bp38>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.899.18" 0 0 1 "" 0 "" 0</Bp38>
+        <Bp39>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.899.18" 0 0 1 "" 0 "" 0</Bp39>
+        <Bp40>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.899.18" 0 0 1 "" 0 "" 0</Bp40>
+        <Bp41>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.899.18" 0 0 1 "" 0 "" 0</Bp41>
+        <Bp42>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.279.9" 0 0 1 "" 0 "" 0</Bp42>
+        <Bp43>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.294.9" 0 0 1 "" 0 "" 0</Bp43>
+        <Bp44>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.283.13" 0 0 1 "" 0 "" 0</Bp44>
+        <Bp45>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.286.17" 0 0 1 "" 0 "" 0</Bp45>
+        <Bp46>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.296.13" 0 0 1 "" 0 "" 0</Bp46>
+        <Bp47>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.313.9" 0 0 1 "" 0 "" 0</Bp47>
+        <Bp48>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\StdDriver\Src\Kmu_Drv.c}.299.17" 0 0 1 "" 0 "" 0</Bp48>
+        <Bp49>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.722.12" 0 0 1 "" 0 "" 0</Bp49>
+        <Bp50>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.0.1" 0 0 1 "" 0 "" 0</Bp50>
+        <Bp51>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.0.1" 0 0 1 "" 0 "" 0</Bp51>
+        <Bp52>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.722.12" 0 0 1 "" 0 "" 0</Bp52>
+        <Bp53>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\main.c}.0.1" 0 0 1 "" 0 "" 0</Bp53>
+        <Bp54>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\main.c}.0.1" 0 0 1 "" 0 "" 0</Bp54>
+        <Bp55>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\main.c}.0.1" 0 0 1 "" 0 "" 0</Bp55>
+        <Bp56>_ 1 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\main.c}.174.24" 0 0 1 "" 0 "" 0</Bp56>
+        <Bp57>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\main.c}.0.1" 0 0 1 "" 0 "" 0</Bp57>
+        <Bp58>_ 1 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.562.12" 0 0 1 "" 0 "" 0</Bp58>
+        <Bp59>_ 1 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\test.c}.567.6" 0 0 1 "" 0 "" 0</Bp59>
+        <Bp60>_ 1 "EMUL_CODE" "{$PROJ_DIR$\..\..\src\main.c}.123.5" 0 0 1 "" 0 "" 0</Bp60>
+        <Count>61</Count>
+    </Breakpoints2>
+    <TermIOLog>
+        <LoggingEnabled>_ 0</LoggingEnabled>
+        <LogFile>_ ""</LogFile>
+    </TermIOLog>
+    <LogFile>
+        <LoggingEnabled>_ 0</LoggingEnabled>
+        <LogFile>_ ""</LogFile>
+        <Category>_ 0</Category>
+    </LogFile>
+    <Aliases>
+        <Count>0</Count>
+        <SuppressDialog>0</SuppressDialog>
+    </Aliases>
+    <DriverProfiling>
+        <Enabled>0</Enabled>
+        <Mode>1</Mode>
+        <Graph>0</Graph>
+        <Symbiont>0</Symbiont>
+        <Exclusions />
+    </DriverProfiling>
+    <CallStackLog>
+        <Enabled>0</Enabled>
+    </CallStackLog>
+    <CallStackStripe>
+        <ShowTiming>1</ShowTiming>
+    </CallStackStripe>
+    <PowerProbe>
+        <Frequency>10000</Frequency>
+        <Probe0>I0</Probe0>
+        <ProbeSetup0>2 1 1 2 0 0</ProbeSetup0>
+    </PowerProbe>
+</settings>

@@ -1,0 +1,18 @@
+{
+  "workspace": {
+    "path": "${workspaceFolder}\\IARProject\\Z20K148MB\\hello_world.eww"
+  },
+  "workspaces": {
+    "${workspaceFolder}\\IARProject\\Z20K148MB\\hello_world.eww": {
+      "configs": {
+        "${workspaceFolder}\\IARProject\\Z20K148MB\\hello_world.ewp": "Debug"
+      },
+      "selected": {
+        "path": "${workspaceFolder}\\IARProject\\Z20K148MB\\hello_world.ewp"
+      }
+    }
+  },
+  "workbench": {
+    "path": "D:\\app\\IAR"
+  }
+}

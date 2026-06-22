@@ -1,0 +1,1594 @@
+###############################################################################
+#
+# IAR ELF Linker V8.32.1.169/W32 for ARM                  22/Jun/2026  09:36:15
+# Copyright 2007-2018 IAR Systems AB.
+#
+#    Output file  =  
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Exe\hello_world.out
+#    Map file     =  
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\List\hello_world.map
+#    Command line =  
+#        -f C:\Users\shish\AppData\Local\Temp\EWD00B.tmp
+#        (C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Adc_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Aes_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Can_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Clk_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Clock_Config.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Cmp_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Cmu_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Common_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Crc_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\crypto.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\CryptoCommon.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Ctim_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Dflash_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Dma_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\EccKeyPair.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Ecdh.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Ecdsa.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Ecies.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Eiru_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Ewdt_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Gpio_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Hmac_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\I2c_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\I2s_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Int_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Kmu_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\main.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Mcpwm_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Pflash_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Pkc_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Pkcs1.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Pmu_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Rtc_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Scm_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\security_config.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Sent_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Serial.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Seru_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Sm2.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Smpu_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Spi_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Srmc_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Stim_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Sysctrl_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Tdg_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\test.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Tim_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Tmu_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Trng_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Uart_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\uds_can.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Wdog_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Xspi_Drv.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\Z20K148MS_Startup.o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj\zhx_key_inject.o
+#        --redirect _Printf=_PrintfFullNoMb --redirect _Scanf=_ScanfFullNoMb
+#        --no_out_extension -o
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Exe\hello_world.out
+#        --map
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\List\hello_world.map
+#        --config
+#        C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\..\..\Platform\Devices\Z20K148MS\MakeRule\IAR\Z20K148MS_Flash.icf
+#        --semihosting --entry Reset_Handler --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0x1f'ffff] { ro };
+"P2":  place in [from 0x1ffe'0000 to 0x1fff'ffff] { section .textrw };
+define block HEAP with size = 512, alignment = 8 { };
+define block CSTACK with size = 4K, alignment = 8 { };
+"A1":  place at end of [from 0x2000'0000 to 0x2001'ffff] {
+          block HEAP, block CSTACK };
+"P3":  place in [from 0x2000'0000 to 0x2001'ffff] { rw };
+initialize by copy { rw };
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                       0x400
+  .intvec            ro code          0x0   0x400  Z20K148MS_Startup.o [1]
+                                  - 0x400   0x400
+
+"P1":                                      0x6a14
+  .text              ro code        0x400   0xd98  Can_Drv.o [1]
+  .text              ro code       0x1198    0x86  ABImemcpy.o [4]
+  .text              ro code       0x121e    0x3a  zero_init3.o [4]
+  .text              ro code       0x1258   0x98c  Hmac_Drv.o [1]
+  .text              ro code       0x1be4     0x6  ABImemclr4.o [4]
+  .text              ro code       0x1bea     0x2  Z20K148MS_Startup.o [1]
+  .text              ro code       0x1bec   0x2ec  Kmu_Drv.o [1]
+  .text              ro code       0x1ed8    0x32  ABImemset48.o [4]
+  .text              ro code       0x1f0a     0x2  Z20K148MS_Startup.o [1]
+  .text              ro code       0x1f0c   0x7ec  Clk_Drv.o [1]
+  .text              ro code       0x26f8    0x22  I64Shl.o [4]
+  .text              ro code       0x271a     0x2  Z20K148MS_Startup.o [1]
+  .text              ro code       0x271c   0x230  I64DivMod.o [4]
+  .text              ro code       0x294c     0x2  I64DivZer.o [4]
+  .text              ro code       0x294e     0x2  Z20K148MS_Startup.o [1]
+  .text              ro code       0x2950   0x670  Pkcs1.o [1]
+  .text              ro code       0x2fc0   0x248  CryptoCommon.o [1]
+  .text              ro code       0x3208   0x3e0  Pkc_Drv.o [1]
+  .text              ro code       0x35e8   0x410  Spi_Drv.o [1]
+  .text              ro code       0x39f8   0x374  Mcpwm_Drv.o [1]
+  .text              ro code       0x3d6c   0x374  Uart_Drv.o [1]
+  .text              ro code       0x40e0   0x354  crypto.o [1]
+  .text              ro code       0x4434   0x264  Tim_Drv.o [1]
+  .text              ro code       0x4698   0x21c  Ctim_Drv.o [1]
+  .text              ro code       0x48b4   0x218  I2s_Drv.o [1]
+  .text              ro code       0x4acc   0x1f0  Clock_Config.o [1]
+  .text              ro code       0x4cbc    0xa8  Pflash_Drv.o [1]
+  .text              ro code       0x4d64    0xbc  Dflash_Drv.o [1]
+  .text              ro code       0x4e20    0xbe  Sysctrl_Drv.o [1]
+  .text              ro code       0x4ede     0x2  Z20K148MS_Startup.o [1]
+  .text              ro code       0x4ee0   0x18c  Dma_Drv.o [1]
+  .text              ro code       0x506c   0x150  I2c_Drv.o [1]
+  .text              ro code       0x51bc   0x13c  Adc_Drv.o [1]
+  .text              ro code       0x52f8   0x130  Rtc_Drv.o [1]
+  .text              ro code       0x5428   0x108  Sent_Drv.o [1]
+  .text              ro code       0x5530   0x104  Tdg_Drv.o [1]
+  .rodata            const         0x5634   0x100  test.o [1]
+  .text              ro code       0x5734    0xe8  Scm_Drv.o [1]
+  .text              ro code       0x581c    0xc8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x58e4    0xb4  Pmu_Drv.o [1]
+  .text              ro code       0x5998    0xac  Stim_Drv.o [1]
+  .text              ro code       0x5a44    0xa8  Cmu_Drv.o [1]
+  .text              ro code       0x5aec    0xa0  Gpio_Drv.o [1]
+  .text              ro code       0x5b8c    0x9c  test.o [1]
+  .text              ro code       0x5c28    0x18  security_config.o [1]
+  Veneer             ro code       0x5c40     0x8  - Linker created -
+  .text              ro code       0x5c48    0x94  Wdog_Drv.o [1]
+  .text              ro code       0x5cdc    0x80  Seru_Drv.o [1]
+  .text              ro code       0x5d5c    0x6c  Xspi_Drv.o [1]
+  .text              ro code       0x5dc8    0x68  Aes_Drv.o [1]
+  .rodata            const         0x5e30    0x60  Adc_Drv.o [1]
+  .text              ro code       0x5e90    0x5e  main.o [1]
+  .text              ro code       0x5eee     0x2  Z20K148MS_Startup.o [1]
+  .text              ro code       0x5ef0    0x54  Trng_Drv.o [1]
+  .text              ro code       0x5f44    0x50  Cmp_Drv.o [1]
+  .rodata            const         0x5f94    0x4c  Can_Drv.o [1]
+  .rodata            const         0x5fe0    0x4c  I2c_Drv.o [1]
+  .rodata            const         0x602c    0x48  Spi_Drv.o [1]
+  .rodata            const         0x6074    0x44  Xspi_Drv.o [1]
+  .text              ro code       0x60b8    0x44  Ewdt_Drv.o [1]
+  .rodata            const         0x60fc    0x40  Dma_Drv.o [1]
+  .rodata            const         0x613c    0x40  Uart_Drv.o [1]
+  .rodata            const         0x617c    0x38  Pkc_Drv.o [1]
+  Initializer bytes  const         0x61b4    0x34  <for P2-1>
+  .rodata            const         0x61e8    0x2c  Kmu_Drv.o [1]
+  .text              ro code       0x6214    0x2c  copy_init3.o [4]
+  .text              ro code       0x6240    0x28  data_init.o [4]
+  .rodata            const         0x6268    0x24  Scm_Drv.o [1]
+  .rodata            const         0x628c    0x24  Tdg_Drv.o [1]
+  .text              ro code       0x62b0    0x22  fpinit_M.o [3]
+  .iar.init_table    const         0x62d4    0x38  - Linker created -
+  .text              ro code       0x630c     0x2  Z20K148MS_Startup.o [1]
+  .rodata            const         0x6310    0x20  Can_Drv.o [1]
+  .rodata            const         0x6330    0x20  Can_Drv.o [1]
+  .rodata            const         0x6350    0x20  test.o [1]
+  .text              ro code       0x6370    0x20  Srmc_Drv.o [1]
+  .text              ro code       0x6390    0x1e  cmain.o [4]
+  .text              ro code       0x63ae     0x4  low_level_init.o [2]
+  .text              ro code       0x63b2     0x4  exit.o [2]
+  .text              ro code       0x63b6     0x2  Z20K148MS_Startup.o [1]
+  .text              ro code       0x63b8     0xa  cexit.o [4]
+  .text              ro code       0x63c2     0x2  Z20K148MS_Startup.o [1]
+  .text              ro code       0x63c4    0x14  exit.o [5]
+  .rodata            const         0x63d8    0x18  Spi_Drv.o [1]
+  .rodata            const         0x63f0    0x18  Spi_Drv.o [1]
+  .rodata            const         0x6408    0x18  Trng_Drv.o [1]
+  .rodata            const         0x6420    0x18  Uart_Drv.o [1]
+  .rodata            const         0x6438    0x18  Uart_Drv.o [1]
+  .rodata            const         0x6450    0x14  Can_Drv.o [1]
+  .rodata            const         0x6464    0x14  Can_Drv.o [1]
+  .rodata            const         0x6478    0x14  Gpio_Drv.o [1]
+  .rodata            const         0x648c    0x14  I2c_Drv.o [1]
+  .rodata            const         0x64a0    0x14  I2s_Drv.o [1]
+  .rodata            const         0x64b4    0x14  Pkcs1.o [1]
+  .rodata            const         0x64c8    0x14  Pkcs1.o [1]
+  .rodata            const         0x64dc    0x14  Pkcs1.o [1]
+  .rodata            const         0x64f0    0x14  Rtc_Drv.o [1]
+  .rodata            const         0x6504    0x10  Cmu_Drv.o [1]
+  .rodata            const         0x6514    0x10  Hmac_Drv.o [1]
+  .rodata            const         0x6524    0x10  I2c_Drv.o [1]
+  .rodata            const         0x6534    0x10  I2c_Drv.o [1]
+  .rodata            const         0x6544    0x10  Tim_Drv.o [1]
+  .rodata            const         0x6554    0x10  Tim_Drv.o [1]
+  .rodata            const         0x6564    0x10  Uart_Drv.o [1]
+  .rodata            const         0x6574     0xc  Adc_Drv.o [1]
+  .rodata            const         0x6580     0xc  Clock_Config.o [1]
+  .rodata            const         0x658c     0xc  Cmu_Drv.o [1]
+  .rodata            const         0x6598     0xc  Kmu_Drv.o [1]
+  .rodata            const         0x65a4     0xc  Mcpwm_Drv.o [1]
+  .rodata            const         0x65b0     0xc  Mcpwm_Drv.o [1]
+  .rodata            const         0x65bc     0xc  Pmu_Drv.o [1]
+  .rodata            const         0x65c8     0xc  Tdg_Drv.o [1]
+  .text              ro code       0x65d4     0xc  cstartup_M.o [4]
+  .rodata            const         0x65e0     0x8  Ewdt_Drv.o [1]
+  .rodata            const         0x65e8     0x8  I2s_Drv.o [1]
+  .rodata            const         0x65f0     0x8  I2s_Drv.o [1]
+  .rodata            const         0x65f8     0x8  Sent_Drv.o [1]
+  .rodata            const         0x6600     0x8  Sent_Drv.o [1]
+  .rodata            const         0x6608     0x8  Uart_Drv.o [1]
+  .rodata            const         0x6610     0x8  Wdog_Drv.o [1]
+  .text              ro code       0x6618     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6620     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6628     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6630     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6638     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6640     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6648     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6650     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6658     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6660     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6668     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6670     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6678     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6680     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6688     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6690     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6698     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66a0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66a8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66b0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66b8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66c0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66c8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66d0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66d8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66e0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66e8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66f0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x66f8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6700     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6708     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6710     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6718     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6720     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6728     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6730     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6738     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6740     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6748     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6750     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6758     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6760     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6768     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6770     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6778     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6780     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6788     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6790     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6798     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67a0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67a8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67b0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67b8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67c0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67c8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67d0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67d8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67e0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67e8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67f0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x67f8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6800     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6808     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6810     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6818     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6820     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6828     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6830     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6838     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6840     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6848     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6850     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6858     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6860     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6868     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6870     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6878     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6880     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6888     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6890     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6898     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68a0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68a8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68b0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68b8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68c0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68c8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68d0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68d8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68e0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68e8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68f0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x68f8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6900     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6908     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6910     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6918     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6920     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6928     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6930     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6938     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6940     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6948     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6950     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6958     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6960     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6968     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6970     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6978     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6980     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6988     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6990     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6998     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69a0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69a8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69b0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69b8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69c0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69c8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69d0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69d8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69e0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69e8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69f0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x69f8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a00     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a08     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a10     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a18     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a20     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a28     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a30     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a38     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a40     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a48     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a50     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a58     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a60     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a68     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a70     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a78     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a80     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a88     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a90     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6a98     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6aa0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6aa8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ab0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ab8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ac0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ac8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ad0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ad8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ae0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ae8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6af0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6af8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b00     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b08     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b10     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b18     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b20     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b28     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b30     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b38     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b40     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b48     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b50     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b58     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b60     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b68     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b70     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b78     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b80     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b88     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b90     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6b98     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ba0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ba8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6bb0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6bb8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6bc0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6bc8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6bd0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6bd8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6be0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6be8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6bf0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6bf8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c00     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c08     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c10     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c18     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c20     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c28     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c30     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c38     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c40     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c48     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c50     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c58     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c60     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c68     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c70     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c78     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c80     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c88     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c90     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6c98     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ca0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ca8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6cb0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6cb8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6cc0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6cc8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6cd0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6cd8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ce0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6ce8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6cf0     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6cf8     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d00     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d08     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d10     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d18     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d20     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d28     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d30     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d38     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d40     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d48     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d50     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d58     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d60     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d68     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d70     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d78     0x8  Z20K148MS_Startup.o [1]
+  .text              ro code       0x6d80     0x8  Z20K148MS_Startup.o [1]
+  Initializer bytes  const         0x6d88     0x8  <for P3-1>
+  .rodata            const         0x6d90     0x4  Aes_Drv.o [1]
+  .rodata            const         0x6d94     0x4  Clk_Drv.o [1]
+  .rodata            const         0x6d98     0x4  Clk_Drv.o [1]
+  .rodata            const         0x6d9c     0x4  Clk_Drv.o [1]
+  .rodata            const         0x6da0     0x4  Clk_Drv.o [1]
+  .rodata            const         0x6da4     0x4  Cmp_Drv.o [1]
+  .rodata            const         0x6da8     0x4  Ctim_Drv.o [1]
+  .rodata            const         0x6dac     0x4  Ctim_Drv.o [1]
+  .rodata            const         0x6db0     0x4  Dflash_Drv.o [1]
+  .rodata            const         0x6db4     0x4  Dflash_Drv.o [1]
+  .rodata            const         0x6db8     0x4  Dma_Drv.o [1]
+  .rodata            const         0x6dbc     0x4  Ewdt_Drv.o [1]
+  .rodata            const         0x6dc0     0x4  Ewdt_Drv.o [1]
+  .rodata            const         0x6dc4     0x4  Hmac_Drv.o [1]
+  .rodata            const         0x6dc8     0x4  Hmac_Drv.o [1]
+  .rodata            const         0x6dcc     0x4  Kmu_Drv.o [1]
+  .rodata            const         0x6dd0     0x4  Kmu_Drv.o [1]
+  .rodata            const         0x6dd4     0x4  Pflash_Drv.o [1]
+  .rodata            const         0x6dd8     0x4  Pflash_Drv.o [1]
+  .rodata            const         0x6ddc     0x4  Pkc_Drv.o [1]
+  .rodata            const         0x6de0     0x4  Pkc_Drv.o [1]
+  .rodata            const         0x6de4     0x4  Pmu_Drv.o [1]
+  .rodata            const         0x6de8     0x4  Pmu_Drv.o [1]
+  .rodata            const         0x6dec     0x4  Rtc_Drv.o [1]
+  .rodata            const         0x6df0     0x4  Rtc_Drv.o [1]
+  .rodata            const         0x6df4     0x4  Scm_Drv.o [1]
+  .rodata            const         0x6df8     0x4  Seru_Drv.o [1]
+  .rodata            const         0x6dfc     0x4  Stim_Drv.o [1]
+  .rodata            const         0x6e00     0x4  test.o [1]
+  .rodata            const         0x6e04     0x4  Trng_Drv.o [1]
+  .rodata            const         0x6e08     0x4  Wdog_Drv.o [1]
+  .rodata            const         0x6e0c     0x4  Xspi_Drv.o [1]
+  .text              ro code       0x6e10     0x4  Z20K148MS_Startup.o [1]
+  .rodata            const         0x6e14     0x0  zero_init3.o [4]
+  .rodata            const         0x6e14     0x0  copy_init3.o [4]
+                                 - 0x6e14  0x6a14
+
+"P2":                                        0x34
+  P2-1                        0x1ffe'0000    0x34  <Init block>
+    .textrw          inited   0x1ffe'0000    0x34  Wdog_Drv.o [1]
+                            - 0x1ffe'0034    0x34
+
+"P3", part 1 of 2:                            0x8
+  P3-1                        0x2000'0000     0x6  <Init block>
+    .data            inited   0x2000'0000     0x4  Pmu_Drv.o [1]
+    .data            inited   0x2000'0004     0x1  Aes_Drv.o [1]
+    .data            inited   0x2000'0005     0x1  Hmac_Drv.o [1]
+                            - 0x2000'0006     0x6
+
+"P3", part 2 of 2:                          0xebc
+  .bss               zero     0x2000'0008   0x3a0  Can_Drv.o [1]
+  .bss               zero     0x2000'03a8   0x168  Uart_Drv.o [1]
+  .bss               zero     0x2000'0510   0x120  I2c_Drv.o [1]
+  .bss               zero     0x2000'0630   0x114  Adc_Drv.o [1]
+  .bss               zero     0x2000'0744   0x100  test.o [1]
+  .bss               zero     0x2000'0844    0xcc  Mcpwm_Drv.o [1]
+  .bss               zero     0x2000'0910    0xb0  Tim_Drv.o [1]
+  .bss               zero     0x2000'09c0    0x90  Spi_Drv.o [1]
+  .bss               zero     0x2000'0a50    0x80  Dma_Drv.o [1]
+  .bss               zero     0x2000'0ad0    0x80  I2s_Drv.o [1]
+  .bss               zero     0x2000'0b50    0x60  Seru_Drv.o [1]
+  .bss               zero     0x2000'0bb0    0x60  Tdg_Drv.o [1]
+  .bss               zero     0x2000'0c10    0x44  Ctim_Drv.o [1]
+  .bss               zero     0x2000'0c54    0x40  crypto.o [1]
+  .bss               zero     0x2000'0c94    0x40  Xspi_Drv.o [1]
+  .bss               zero     0x2000'0cd4    0x3c  Sent_Drv.o [1]
+  .bss               zero     0x2000'0d10    0x34  Pkc_Drv.o [1]
+  .bss               zero     0x2000'0d44    0x20  Can_Drv.o [1]
+  .bss               zero     0x2000'0d64    0x20  Can_Drv.o [1]
+  .bss               zero     0x2000'0d84    0x20  Cmu_Drv.o [1]
+  .bss               zero     0x2000'0da4    0x20  I2s_Drv.o [1]
+  .bss               zero     0x2000'0dc4    0x20  Scm_Drv.o [1]
+  .bss               zero     0x2000'0de4    0x20  test.o [1]
+  .bss               zero     0x2000'0e04    0x14  Trng_Drv.o [1]
+  .bss               zero     0x2000'0e18    0x10  Rtc_Drv.o [1]
+  .bss               zero     0x2000'0e28    0x10  Stim_Drv.o [1]
+  .bss               zero     0x2000'0e38     0xc  Adc_Drv.o [1]
+  .bss               zero     0x2000'0e44     0xc  Clk_Drv.o [1]
+  .bss               zero     0x2000'0e50     0xc  Dflash_Drv.o [1]
+  .bss               zero     0x2000'0e5c     0xc  Pflash_Drv.o [1]
+  .bss               zero     0x2000'0e68     0x8  Aes_Drv.o [1]
+  .bss               zero     0x2000'0e70     0x8  Cmp_Drv.o [1]
+  .bss               zero     0x2000'0e78     0x8  I2s_Drv.o [1]
+  .bss               zero     0x2000'0e80     0x8  Kmu_Drv.o [1]
+  .bss               zero     0x2000'0e88     0x8  Pmu_Drv.o [1]
+  .bss               zero     0x2000'0e90     0x4  crypto.o [1]
+  .bss               zero     0x2000'0e94     0x4  Ewdt_Drv.o [1]
+  .bss               zero     0x2000'0e98     0x4  Gpio_Drv.o [1]
+  .bss               zero     0x2000'0e9c     0x4  Hmac_Drv.o [1]
+  .bss               zero     0x2000'0ea0     0x4  Hmac_Drv.o [1]
+  .bss               zero     0x2000'0ea4     0x4  Rtc_Drv.o [1]
+  .bss               zero     0x2000'0ea8     0x4  Scm_Drv.o [1]
+  .bss               zero     0x2000'0eac     0x4  Sent_Drv.o [1]
+  .bss               zero     0x2000'0eb0     0x4  Seru_Drv.o [1]
+  .bss               zero     0x2000'0eb4     0x4  Srmc_Drv.o [1]
+  .bss               zero     0x2000'0eb8     0x4  Wdog_Drv.o [1]
+  .bss               zero     0x2000'0ebc     0x2  Pkcs1.o [1]
+  .bss               zero     0x2000'0ebe     0x1  Aes_Drv.o [1]
+  .bss               zero     0x2000'0ebf     0x1  crypto.o [1]
+  .bss               zero     0x2000'0ec0     0x1  Hmac_Drv.o [1]
+  .bss               zero     0x2000'0ec1     0x1  Hmac_Drv.o [1]
+  .bss               zero     0x2000'0ec2     0x1  Hmac_Drv.o [1]
+  .bss               zero     0x2000'0ec3     0x1  Hmac_Drv.o [1]
+                            - 0x2000'0ec4   0xebc
+
+"A1":                                      0x1000
+  CSTACK                      0x2001'f000  0x1000  <Block>
+    CSTACK           uninit   0x2001'f000  0x1000  <Block tail>
+                            - 0x2002'0000  0x1000
+
+Unused ranges:
+
+         From           To       Size
+         ----           --       ----
+       0x6e14    0x1f'ffff  0x1f'91ec
+  0x1ffe'0034  0x1fff'ffff   0x1'ffcc
+  0x2000'0ec4  0x2001'efff   0x1'e13c
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0xebc:
+          0x2000'0008  0xebc
+
+Copy (__iar_copy_init3)
+    1 source range, total size 0x8 (133% of destination):
+               0x6d88    0x8
+    1 destination range, total size 0x6:
+          0x2000'0000    0x6
+
+Copy (__iar_copy_init3)
+    1 source range, total size 0x34:
+               0x61b4   0x34
+    1 destination range, total size 0x34:
+          0x1ffe'0000   0x34
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module               ro code  rw code  ro data  rw data
+    ------               -------  -------  -------  -------
+command line/config:
+    -------------------------------------------------------
+    Total:
+
+C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj: [1]
+    Adc_Drv.o                316               108      288
+    Aes_Drv.o                104                 5       10
+    Can_Drv.o              3 480               180      992
+    Clk_Drv.o              2 028                16       12
+    Clock_Config.o           496                12
+    Cmp_Drv.o                 80                 4        8
+    Cmu_Drv.o                168                28       32
+    CryptoCommon.o           584
+    Ctim_Drv.o               540                 8       68
+    Dflash_Drv.o             188                 8       12
+    Dma_Drv.o                396                68      128
+    Ewdt_Drv.o                68                16        4
+    Gpio_Drv.o               160                20        4
+    Hmac_Drv.o             2 444                25       13
+    I2c_Drv.o                336               128      288
+    I2s_Drv.o                536                36      168
+    Kmu_Drv.o                748                64        8
+    Mcpwm_Drv.o              884                24      204
+    Pflash_Drv.o             168                 8       12
+    Pkc_Drv.o                992                64       52
+    Pkcs1.o                1 648                60        2
+    Pmu_Drv.o                180                24       12
+    Rtc_Drv.o                304                28       20
+    Scm_Drv.o                232                40       36
+    Sent_Drv.o               264                16       64
+    Seru_Drv.o               128                 4      100
+    Spi_Drv.o              1 040               120      144
+    Srmc_Drv.o                32                          4
+    Stim_Drv.o               172                 4       16
+    Sysctrl_Drv.o            190
+    Tdg_Drv.o                260                48       96
+    Tim_Drv.o                612                32      176
+    Trng_Drv.o                84                28       20
+    Uart_Drv.o               884               136      360
+    Wdog_Drv.o               148       52       64        4
+    Xspi_Drv.o               108                72       64
+    Z20K148MS_Startup.o    3 150
+    crypto.o                 852                         69
+    main.o                    94
+    security_config.o         24
+    test.o                   156               292      288
+    -------------------------------------------------------
+    Total:                25 278       52    1 790    3 778
+
+dl7M_tlf.a: [2]
+    exit.o                     4
+    low_level_init.o           4
+    -------------------------------------------------------
+    Total:                     8
+
+m7M_tls.a: [3]
+    fpinit_M.o                34
+    -------------------------------------------------------
+    Total:                    34
+
+rt7M_tl.a: [4]
+    ABImemclr4.o               6
+    ABImemcpy.o              134
+    ABImemset48.o             50
+    I64DivMod.o              560
+    I64DivZer.o                2
+    I64Shl.o                  34
+    cexit.o                   10
+    cmain.o                   30
+    copy_init3.o              44
+    cstartup_M.o              12
+    data_init.o               40
+    zero_init3.o              58
+    -------------------------------------------------------
+    Total:                   980
+
+shb_l.a: [5]
+    exit.o                    20
+    -------------------------------------------------------
+    Total:                    20
+
+    Gaps                                         4
+    Linker created             8                58    4 096
+-----------------------------------------------------------
+    Grand Total:          26 328       52    1 852    7 874
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base        0x62d4          --   Gb  - Linker created -
+.iar.init_table$$Limit       0x630c          --   Gb  - Linker created -
+?main                        0x6391         Code  Gb  cmain.o [4]
+Adc0_DriverIrqHandler        0x52bd    0xe  Code  Gb  Adc_Drv.o [1]
+Adc1_DriverIrqHandler        0x52cb    0xe  Code  Gb  Adc_Drv.o [1]
+Adc2_DriverIrqHandler        0x52d9    0xe  Code  Gb  Adc_Drv.o [1]
+Adc_IntHandler               0x51c3   0xfa  Code  Lc  Adc_Drv.o [1]
+Adc_IntMaskStatus       0x2000'0e38    0xc  Data  Lc  Adc_Drv.o [1]
+Adc_IntStatusTable           0x5e30   0x60  Data  Lc  Adc_Drv.o [1]
+Adc_IsrCbFunc           0x2000'0630  0x114  Data  Lc  Adc_Drv.o [1]
+Adc_RegWPtr                  0x6574    0xc  Data  Lc  Adc_Drv.o [1]
+Aes_DriverIrqHandler         0x5dcf   0x52  Code  Gb  Aes_Drv.o [1]
+Aes_ErrorFlag           0x2000'0ebe    0x1  Data  Lc  Aes_Drv.o [1]
+Aes_IntFlag             0x2000'0004    0x1  Data  Lc  Aes_Drv.o [1]
+Aes_IsrCb               0x2000'0e68    0x8  Data  Lc  Aes_Drv.o [1]
+Aes_RegWPtr                  0x6d90    0x4  Data  Lc  Aes_Drv.o [1]
+CSTACK$$Base            0x2001'f000          --   Gb  - Linker created -
+CSTACK$$Limit           0x2002'0000          --   Gb  - Linker created -
+Can0_BusOff_DriverIrqHandler
+                              0xb7b    0xe  Code  Gb  Can_Drv.o [1]
+Can0_Erf_DriverIrqHandler
+                              0xb6d    0xe  Code  Gb  Can_Drv.o [1]
+Can0_Err_DriverIrqHandler
+                              0xb89   0x14  Code  Gb  Can_Drv.o [1]
+Can0_Mb0_DriverIrqHandler
+                              0xbb1   0x10  Code  Gb  Can_Drv.o [1]
+Can0_Mb16To31_DriverIrqHandler
+                              0xc01   0x10  Code  Gb  Can_Drv.o [1]
+Can0_Mb1_DriverIrqHandler
+                              0xbc1   0x10  Code  Gb  Can_Drv.o [1]
+Can0_Mb2To3_DriverIrqHandler
+                              0xbd1   0x10  Code  Gb  Can_Drv.o [1]
+Can0_Mb32To47_DriverIrqHandler
+                              0xc11   0x10  Code  Gb  Can_Drv.o [1]
+Can0_Mb48To63_DriverIrqHandler
+                              0xc21   0x10  Code  Gb  Can_Drv.o [1]
+Can0_Mb4To7_DriverIrqHandler
+                              0xbe1   0x10  Code  Gb  Can_Drv.o [1]
+Can0_Mb64To95_DriverIrqHandler
+                              0xc31   0x10  Code  Gb  Can_Drv.o [1]
+Can0_Mb8To15_DriverIrqHandler
+                              0xbf1   0x10  Code  Gb  Can_Drv.o [1]
+Can0_Mb96To127_DriverIrqHandler
+                              0xc41   0x10  Code  Gb  Can_Drv.o [1]
+Can0_PnWake_DriverIrqHandler
+                              0xb9d   0x14  Code  Gb  Can_Drv.o [1]
+Can1_BusOff_DriverIrqHandler
+                              0xc5f    0xe  Code  Gb  Can_Drv.o [1]
+Can1_Erf_DriverIrqHandler
+                              0xc51    0xe  Code  Gb  Can_Drv.o [1]
+Can1_Err_DriverIrqHandler
+                              0xc6d   0x14  Code  Gb  Can_Drv.o [1]
+Can1_Mb0_DriverIrqHandler
+                              0xc95   0x10  Code  Gb  Can_Drv.o [1]
+Can1_Mb16To31_DriverIrqHandler
+                              0xce5   0x10  Code  Gb  Can_Drv.o [1]
+Can1_Mb1_DriverIrqHandler
+                              0xca5   0x10  Code  Gb  Can_Drv.o [1]
+Can1_Mb2To3_DriverIrqHandler
+                              0xcb5   0x10  Code  Gb  Can_Drv.o [1]
+Can1_Mb32To47_DriverIrqHandler
+                              0xcf5   0x10  Code  Gb  Can_Drv.o [1]
+Can1_Mb48To63_DriverIrqHandler
+                              0xd05   0x10  Code  Gb  Can_Drv.o [1]
+Can1_Mb4To7_DriverIrqHandler
+                              0xcc5   0x10  Code  Gb  Can_Drv.o [1]
+Can1_Mb64To95_DriverIrqHandler
+                              0xd15   0x10  Code  Gb  Can_Drv.o [1]
+Can1_Mb8To15_DriverIrqHandler
+                              0xcd5   0x10  Code  Gb  Can_Drv.o [1]
+Can1_Mb96To127_DriverIrqHandler
+                              0xd25   0x10  Code  Gb  Can_Drv.o [1]
+Can1_PnWake_DriverIrqHandler
+                              0xc81   0x14  Code  Gb  Can_Drv.o [1]
+Can2_BusOff_DriverIrqHandler
+                              0xd35    0xe  Code  Gb  Can_Drv.o [1]
+Can2_Err_DriverIrqHandler
+                              0xd43   0x14  Code  Gb  Can_Drv.o [1]
+Can2_Mb0_DriverIrqHandler
+                              0xd6b   0x10  Code  Gb  Can_Drv.o [1]
+Can2_Mb16To31_DriverIrqHandler
+                              0xdbb   0x10  Code  Gb  Can_Drv.o [1]
+Can2_Mb1_DriverIrqHandler
+                              0xd7b   0x10  Code  Gb  Can_Drv.o [1]
+Can2_Mb2To3_DriverIrqHandler
+                              0xd8b   0x10  Code  Gb  Can_Drv.o [1]
+Can2_Mb32To47_DriverIrqHandler
+                              0xdcb   0x10  Code  Gb  Can_Drv.o [1]
+Can2_Mb48To63_DriverIrqHandler
+                              0xddb   0x10  Code  Gb  Can_Drv.o [1]
+Can2_Mb4To7_DriverIrqHandler
+                              0xd9b   0x10  Code  Gb  Can_Drv.o [1]
+Can2_Mb8To15_DriverIrqHandler
+                              0xdab   0x10  Code  Gb  Can_Drv.o [1]
+Can2_PnWake_DriverIrqHandler
+                              0xd57   0x14  Code  Gb  Can_Drv.o [1]
+Can3_BusOff_DriverIrqHandler
+                              0xdeb    0xe  Code  Gb  Can_Drv.o [1]
+Can3_Err_DriverIrqHandler
+                              0xdf9   0x14  Code  Gb  Can_Drv.o [1]
+Can3_Mb0_DriverIrqHandler
+                              0xe21   0x10  Code  Gb  Can_Drv.o [1]
+Can3_Mb16To31_DriverIrqHandler
+                              0xe71   0x10  Code  Gb  Can_Drv.o [1]
+Can3_Mb1_DriverIrqHandler
+                              0xe31   0x10  Code  Gb  Can_Drv.o [1]
+Can3_Mb2To3_DriverIrqHandler
+                              0xe41   0x10  Code  Gb  Can_Drv.o [1]
+Can3_Mb32To47_DriverIrqHandler
+                              0xe81   0x10  Code  Gb  Can_Drv.o [1]
+Can3_Mb48To63_DriverIrqHandler
+                              0xe91   0x10  Code  Gb  Can_Drv.o [1]
+Can3_Mb4To7_DriverIrqHandler
+                              0xe51   0x10  Code  Gb  Can_Drv.o [1]
+Can3_Mb8To15_DriverIrqHandler
+                              0xe61   0x10  Code  Gb  Can_Drv.o [1]
+Can3_PnWake_DriverIrqHandler
+                              0xe0d   0x14  Code  Gb  Can_Drv.o [1]
+Can4_BusOff_DriverIrqHandler
+                              0xea1    0xe  Code  Gb  Can_Drv.o [1]
+Can4_Err_DriverIrqHandler
+                              0xeaf   0x14  Code  Gb  Can_Drv.o [1]
+Can4_Mb0_DriverIrqHandler
+                              0xed7   0x10  Code  Gb  Can_Drv.o [1]
+Can4_Mb16To31_DriverIrqHandler
+                              0xf27   0x10  Code  Gb  Can_Drv.o [1]
+Can4_Mb1_DriverIrqHandler
+                              0xee7   0x10  Code  Gb  Can_Drv.o [1]
+Can4_Mb2To3_DriverIrqHandler
+                              0xef7   0x10  Code  Gb  Can_Drv.o [1]
+Can4_Mb32To47_DriverIrqHandler
+                              0xf37   0x10  Code  Gb  Can_Drv.o [1]
+Can4_Mb48To63_DriverIrqHandler
+                              0xf47   0x10  Code  Gb  Can_Drv.o [1]
+Can4_Mb4To7_DriverIrqHandler
+                              0xf07   0x10  Code  Gb  Can_Drv.o [1]
+Can4_Mb8To15_DriverIrqHandler
+                              0xf17   0x10  Code  Gb  Can_Drv.o [1]
+Can4_PnWake_DriverIrqHandler
+                              0xec3   0x14  Code  Gb  Can_Drv.o [1]
+Can5_BusOff_DriverIrqHandler
+                              0xf57    0xe  Code  Gb  Can_Drv.o [1]
+Can5_Err_DriverIrqHandler
+                              0xf65   0x14  Code  Gb  Can_Drv.o [1]
+Can5_Mb0_DriverIrqHandler
+                              0xf8d   0x10  Code  Gb  Can_Drv.o [1]
+Can5_Mb16To31_DriverIrqHandler
+                              0xfdd   0x10  Code  Gb  Can_Drv.o [1]
+Can5_Mb1_DriverIrqHandler
+                              0xf9d   0x10  Code  Gb  Can_Drv.o [1]
+Can5_Mb2To3_DriverIrqHandler
+                              0xfad   0x10  Code  Gb  Can_Drv.o [1]
+Can5_Mb32To47_DriverIrqHandler
+                              0xfed   0x10  Code  Gb  Can_Drv.o [1]
+Can5_Mb48To63_DriverIrqHandler
+                              0xffd   0x10  Code  Gb  Can_Drv.o [1]
+Can5_Mb4To7_DriverIrqHandler
+                              0xfbd   0x10  Code  Gb  Can_Drv.o [1]
+Can5_Mb8To15_DriverIrqHandler
+                              0xfcd   0x10  Code  Gb  Can_Drv.o [1]
+Can5_PnWake_DriverIrqHandler
+                              0xf79   0x14  Code  Gb  Can_Drv.o [1]
+Can6_BusOff_DriverIrqHandler
+                             0x100d    0xe  Code  Gb  Can_Drv.o [1]
+Can6_Err_DriverIrqHandler
+                             0x101b   0x14  Code  Gb  Can_Drv.o [1]
+Can6_Mb0_DriverIrqHandler
+                             0x1043   0x10  Code  Gb  Can_Drv.o [1]
+Can6_Mb16To31_DriverIrqHandler
+                             0x1093   0x10  Code  Gb  Can_Drv.o [1]
+Can6_Mb1_DriverIrqHandler
+                             0x1053   0x10  Code  Gb  Can_Drv.o [1]
+Can6_Mb2To3_DriverIrqHandler
+                             0x1063   0x10  Code  Gb  Can_Drv.o [1]
+Can6_Mb32To47_DriverIrqHandler
+                             0x10a3   0x10  Code  Gb  Can_Drv.o [1]
+Can6_Mb48To63_DriverIrqHandler
+                             0x10b3   0x10  Code  Gb  Can_Drv.o [1]
+Can6_Mb4To7_DriverIrqHandler
+                             0x1073   0x10  Code  Gb  Can_Drv.o [1]
+Can6_Mb8To15_DriverIrqHandler
+                             0x1083   0x10  Code  Gb  Can_Drv.o [1]
+Can6_PnWake_DriverIrqHandler
+                             0x102f   0x14  Code  Gb  Can_Drv.o [1]
+Can7_BusOff_DriverIrqHandler
+                             0x10c3    0xe  Code  Gb  Can_Drv.o [1]
+Can7_Err_DriverIrqHandler
+                             0x10d1   0x14  Code  Gb  Can_Drv.o [1]
+Can7_Mb0_DriverIrqHandler
+                             0x10f9   0x10  Code  Gb  Can_Drv.o [1]
+Can7_Mb16To31_DriverIrqHandler
+                             0x1149   0x10  Code  Gb  Can_Drv.o [1]
+Can7_Mb1_DriverIrqHandler
+                             0x1109   0x10  Code  Gb  Can_Drv.o [1]
+Can7_Mb2To3_DriverIrqHandler
+                             0x1119   0x10  Code  Gb  Can_Drv.o [1]
+Can7_Mb32To47_DriverIrqHandler
+                             0x1159   0x10  Code  Gb  Can_Drv.o [1]
+Can7_Mb48To63_DriverIrqHandler
+                             0x1169   0x10  Code  Gb  Can_Drv.o [1]
+Can7_Mb4To7_DriverIrqHandler
+                             0x1129   0x10  Code  Gb  Can_Drv.o [1]
+Can7_Mb8To15_DriverIrqHandler
+                             0x1139   0x10  Code  Gb  Can_Drv.o [1]
+Can7_PnWake_DriverIrqHandler
+                             0x10e5   0x14  Code  Gb  Can_Drv.o [1]
+Can_BusOffHandler             0x477   0xca  Code  Lc  Can_Drv.o [1]
+Can_EccHandler                0x69d   0x9c  Code  Lc  Can_Drv.o [1]
+Can_ErfHandler                0x409   0x6e  Code  Lc  Can_Drv.o [1]
+Can_ErrHandler                0x541   0x98  Code  Lc  Can_Drv.o [1]
+Can_Esr1Buf             0x2000'0d44   0x20  Data  Lc  Can_Drv.o [1]
+Can_IntMaskStatus1      0x2000'0d64   0x20  Data  Lc  Can_Drv.o [1]
+Can_InterruptFlagMaskTable
+                             0x5f94   0x4c  Data  Lc  Can_Drv.o [1]
+Can_IsrCbFunc           0x2000'0008  0x3a0  Data  Lc  Can_Drv.o [1]
+Can_Mb0To15Handler            0x739  0x154  Code  Lc  Can_Drv.o [1]
+Can_Mb16To31Handler           0x88d   0x96  Code  Lc  Can_Drv.o [1]
+Can_Mb32To47Handler           0x923   0x94  Code  Lc  Can_Drv.o [1]
+Can_Mb48To63Handler           0x9b7   0x98  Code  Lc  Can_Drv.o [1]
+Can_Mb64To95Handler           0xa4f   0x90  Code  Lc  Can_Drv.o [1]
+Can_Mb96To127Handler          0xadf   0x84  Code  Lc  Can_Drv.o [1]
+Can_PnWakeHandler             0x5d9   0x74  Code  Lc  Can_Drv.o [1]
+Can_RegBfPtr                 0x6310   0x20  Data  Lc  Can_Drv.o [1]
+Can_RegWPtr                  0x6330   0x20  Data  Lc  Can_Drv.o [1]
+Can_SelfWakeupHandler         0x64d   0x50  Code  Lc  Can_Drv.o [1]
+Clk_BypassPllFilter          0x203d   0x32  Code  Lc  Clk_Drv.o [1]
+Clk_ClearIntFlag             0x2635   0x9c  Code  Gb  Clk_Drv.o [1]
+Clk_ConfigPll                0x23a7   0x7e  Code  Gb  Clk_Drv.o [1]
+Clk_EnableFro64m             0x206f   0x46  Code  Gb  Clk_Drv.o [1]
+Clk_EnableOsc                0x212f   0xb4  Code  Gb  Clk_Drv.o [1]
+Clk_EnablePll                0x20b5   0x7a  Code  Gb  Clk_Drv.o [1]
+Clk_GetPllFreq               0x22e3   0xc4  Code  Gb  Clk_Drv.o [1]
+Clk_LockReg                  0x1f2b   0x3a  Code  Lc  Clk_Drv.o [1]
+Clk_PmuRegBfPtr              0x6da0    0x4  Data  Lc  Clk_Drv.o [1]
+Clk_RtcRegBfPtr              0x6d94    0x4  Data  Lc  Clk_Drv.o [1]
+Clk_SccIsrCbFuncPtr     0x2000'0e44    0xc  Data  Lc  Clk_Drv.o [1]
+Clk_SccRegBfPtr              0x6d98    0x4  Data  Lc  Clk_Drv.o [1]
+Clk_SccRegWPtr               0x6d9c    0x4  Data  Lc  Clk_Drv.o [1]
+Clk_SetClkDivider            0x2425   0x84  Code  Gb  Clk_Drv.o [1]
+Clk_SetModuleSrc             0x24a9   0x4e  Code  Gb  Clk_Drv.o [1]
+Clk_SetSysClk                0x21e3  0x100  Code  Gb  Clk_Drv.o [1]
+Clk_UnlockReg                0x1f13   0x18  Code  Lc  Clk_Drv.o [1]
+Clk_WaitClkReady             0x24f7  0x12e  Code  Gb  Clk_Drv.o [1]
+Cmp0_DriverIrqHandler        0x5f4b   0x40  Code  Gb  Cmp_Drv.o [1]
+Cmp_IsrCbFunc           0x2000'0e70    0x8  Data  Lc  Cmp_Drv.o [1]
+Cmp_RegWPtr                  0x6da4    0x4  Data  Lc  Cmp_Drv.o [1]
+Cmu0_DriverIrqHandler        0x5aa9    0xe  Code  Gb  Cmu_Drv.o [1]
+Cmu1_DriverIrqHandler        0x5ab7    0xe  Code  Gb  Cmu_Drv.o [1]
+Cmu2_DriverIrqHandler        0x5ac5    0xe  Code  Gb  Cmu_Drv.o [1]
+Cmu3_DriverIrqHandler        0x5ad3    0xe  Code  Gb  Cmu_Drv.o [1]
+Cmu_IntHandler               0x5a4b   0x5e  Code  Lc  Cmu_Drv.o [1]
+Cmu_IntMaskTable             0x658c    0xc  Data  Lc  Cmu_Drv.o [1]
+Cmu_IsrCbFunc           0x2000'0d84   0x20  Data  Lc  Cmu_Drv.o [1]
+Cmu_RegWPtr                  0x6504   0x10  Data  Lc  Cmu_Drv.o [1]
+Common_DisableInterrupts
+                             0x5c55    0x4  Code  Lc  Wdog_Drv.o [1]
+Common_Dsb                   0x51bd    0x6  Code  Lc  Adc_Drv.o [1]
+Common_Dsb                   0x5dc9    0x6  Code  Lc  Aes_Drv.o [1]
+Common_Dsb                    0x401    0x6  Code  Lc  Can_Drv.o [1]
+Common_Dsb                   0x1f0d    0x6  Code  Lc  Clk_Drv.o [1]
+Common_Dsb                   0x5f45    0x6  Code  Lc  Cmp_Drv.o [1]
+Common_Dsb                   0x5a45    0x6  Code  Lc  Cmu_Drv.o [1]
+Common_Dsb                   0x4699    0x6  Code  Lc  Ctim_Drv.o [1]
+Common_Dsb                   0x4d65    0x6  Code  Lc  Dflash_Drv.o [1]
+Common_Dsb                   0x4ee1    0x6  Code  Lc  Dma_Drv.o [1]
+Common_Dsb                   0x5aed    0x6  Code  Lc  Gpio_Drv.o [1]
+Common_Dsb                   0x1259    0x6  Code  Lc  Hmac_Drv.o [1]
+Common_Dsb                   0x506d    0x6  Code  Lc  I2c_Drv.o [1]
+Common_Dsb                   0x48b5    0x6  Code  Lc  I2s_Drv.o [1]
+Common_Dsb                   0x1bed    0x6  Code  Lc  Kmu_Drv.o [1]
+Common_Dsb                   0x4cbd    0x6  Code  Lc  Pflash_Drv.o [1]
+Common_Dsb                   0x3209    0x6  Code  Lc  Pkc_Drv.o [1]
+Common_Dsb                   0x58e5    0x6  Code  Lc  Pmu_Drv.o [1]
+Common_Dsb                   0x52f9    0x6  Code  Lc  Rtc_Drv.o [1]
+Common_Dsb                   0x5735    0x6  Code  Lc  Scm_Drv.o [1]
+Common_Dsb                   0x5429    0x6  Code  Lc  Sent_Drv.o [1]
+Common_Dsb                   0x5cdd    0x6  Code  Lc  Seru_Drv.o [1]
+Common_Dsb                   0x35e9    0x6  Code  Lc  Spi_Drv.o [1]
+Common_Dsb                   0x6371    0x6  Code  Lc  Srmc_Drv.o [1]
+Common_Dsb                   0x5999    0x6  Code  Lc  Stim_Drv.o [1]
+Common_Dsb                   0x5531    0x6  Code  Lc  Tdg_Drv.o [1]
+Common_Dsb                   0x4435    0x6  Code  Lc  Tim_Drv.o [1]
+Common_Dsb                   0x5ef1    0x6  Code  Lc  Trng_Drv.o [1]
+Common_Dsb                   0x5c49    0x6  Code  Lc  Wdog_Drv.o [1]
+Common_Dsb                   0x5d5d    0x6  Code  Lc  Xspi_Drv.o [1]
+Common_EnableInterrupts
+                             0x5c51    0x4  Code  Lc  Wdog_Drv.o [1]
+Common_GetPrimask            0x5c59    0xe  Code  Lc  Wdog_Drv.o [1]
+Crypto_CmpLongInteger        0x3033   0x38  Code  Gb  CryptoCommon.o [1]
+Crypto_CmpOctetString        0x2ff7   0x3c  Code  Gb  CryptoCommon.o [1]
+Crypto_CpyMem                0x2fd9   0x1e  Code  Gb  CryptoCommon.o [1]
+Crypto_GenerateHash          0x318d   0x7c  Code  Gb  CryptoCommon.o [1]
+Crypto_GetHashDigestSize
+                             0x3119   0x36  Code  Gb  CryptoCommon.o [1]
+Crypto_HashFinish            0x421d   0x7c  Code  Gb  crypto.o [1]
+Crypto_HashStart             0x40e1   0x12  Code  Gb  crypto.o [1]
+Crypto_HashUpdate            0x40f3  0x12a  Code  Gb  crypto.o [1]
+Crypto_InitHmacConfigPara
+                             0x314f   0x3e  Code  Gb  CryptoCommon.o [1]
+Crypto_Integer2OctetString
+                             0x30b3   0x66  Code  Gb  CryptoCommon.o [1]
+Crypto_OctetString2Integer
+                             0x306b   0x48  Code  Gb  CryptoCommon.o [1]
+Crypto_RsaSign               0x4299   0xd8  Code  Gb  crypto.o [1]
+Crypto_RsaVerify             0x4371   0xb6  Code  Gb  crypto.o [1]
+Crypto_SetMem                0x2fc1   0x18  Code  Gb  CryptoCommon.o [1]
+CtimIsrCbFunc           0x2000'0c10   0x44  Data  Lc  Ctim_Drv.o [1]
+Ctim_Fecf_DriverIrqHandler
+                             0x489d    0xc  Code  Gb  Ctim_Drv.o [1]
+Ctim_HandleChannel0FallingEdge
+                             0x469f   0x2c  Code  Lc  Ctim_Drv.o [1]
+Ctim_HandleChannel0RisingEdge
+                             0x4771   0x2c  Code  Lc  Ctim_Drv.o [1]
+Ctim_HandleChannel1FallingEdge
+                             0x46cb   0x2c  Code  Lc  Ctim_Drv.o [1]
+Ctim_HandleChannel1RisingEdge
+                             0x479d   0x2c  Code  Lc  Ctim_Drv.o [1]
+Ctim_HandleChannel2FallingEdge
+                             0x46f7   0x2c  Code  Lc  Ctim_Drv.o [1]
+Ctim_HandleChannel2RisingEdge
+                             0x47c9   0x2c  Code  Lc  Ctim_Drv.o [1]
+Ctim_HandleChannel3FallingEdge
+                             0x4723   0x2c  Code  Lc  Ctim_Drv.o [1]
+Ctim_HandleChannel3RisingEdge
+                             0x47f5   0x2c  Code  Lc  Ctim_Drv.o [1]
+Ctim_HandleFallingEdge       0x474f   0x22  Code  Lc  Ctim_Drv.o [1]
+Ctim_HandleOverFlow          0x4843   0x40  Code  Lc  Ctim_Drv.o [1]
+Ctim_HandleRisingEdge        0x4821   0x22  Code  Lc  Ctim_Drv.o [1]
+Ctim_Overflow_DriverIrqHandler
+                             0x48a9    0xc  Code  Gb  Ctim_Drv.o [1]
+Ctim_Recf_DriverIrqHandler
+                             0x4891    0xc  Code  Gb  Ctim_Drv.o [1]
+Ctim_RegBfPtr                0x6da8    0x4  Data  Lc  Ctim_Drv.o [1]
+Ctim_RegWPtr                 0x6dac    0x4  Data  Lc  Ctim_Drv.o [1]
+DFlash_IsrCbFunc        0x2000'0e50    0xc  Data  Lc  Dflash_Drv.o [1]
+Dflash_CmdComplete_DriverIrqHandler
+                             0x4d6b   0x26  Code  Gb  Dflash_Drv.o [1]
+Dflash_Ecc_DriverIrqHandler
+                             0x4d91   0x42  Code  Gb  Dflash_Drv.o [1]
+Dflash_GetStatus             0x4de7   0x12  Code  Gb  Dflash_Drv.o [1]
+Dflash_Init                  0x4df9   0x18  Code  Gb  Dflash_Drv.o [1]
+Dflash_RegBfPtr              0x6db0    0x4  Data  Lc  Dflash_Drv.o [1]
+Dflash_RegWPtr               0x6db4    0x4  Data  Lc  Dflash_Drv.o [1]
+Dflash_SetWaitState          0x4dd3   0x14  Code  Gb  Dflash_Drv.o [1]
+Dma_Ch0_DriverIrqHandler
+                             0x4f7d    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch10_DriverIrqHandler
+                             0x5009    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch11_DriverIrqHandler
+                             0x5017    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch12_DriverIrqHandler
+                             0x5025    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch13_DriverIrqHandler
+                             0x5033    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch14_DriverIrqHandler
+                             0x5041    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch15_DriverIrqHandler
+                             0x504f    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch1_DriverIrqHandler
+                             0x4f8b    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch2_DriverIrqHandler
+                             0x4f99    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch3_DriverIrqHandler
+                             0x4fa7    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch4_DriverIrqHandler
+                             0x4fb5    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch5_DriverIrqHandler
+                             0x4fc3    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch6_DriverIrqHandler
+                             0x4fd1    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch7_DriverIrqHandler
+                             0x4fdf    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch8_DriverIrqHandler
+                             0x4fed    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_Ch9_DriverIrqHandler
+                             0x4ffb    0xe  Code  Gb  Dma_Drv.o [1]
+Dma_ChannelMask              0x60fc   0x40  Data  Lc  Dma_Drv.o [1]
+Dma_DoneIntHandler           0x4ee7   0x54  Code  Lc  Dma_Drv.o [1]
+Dma_Err_DriverIrqHandler
+                             0x4f3b   0x42  Code  Gb  Dma_Drv.o [1]
+Dma_IsrCb               0x2000'0a50   0x80  Data  Lc  Dma_Drv.o [1]
+Dma_RegWPtr                  0x6db8    0x4  Data  Lc  Dma_Drv.o [1]
+Ewdt_DriverIrqHandler        0x60e5    0x8  Code  Gb  Ewdt_Drv.o [1]
+Ewdt_IntFlagMask             0x65e0    0x8  Data  Lc  Ewdt_Drv.o [1]
+Ewdt_IntHandler              0x60b9   0x2c  Code  Lc  Ewdt_Drv.o [1]
+Ewdt_IsrCb              0x2000'0e94    0x4  Data  Lc  Ewdt_Drv.o [1]
+Ewdt_RegBfPtr                0x6dbc    0x4  Data  Lc  Ewdt_Drv.o [1]
+Ewdt_RegWPtr                 0x6dc0    0x4  Data  Lc  Ewdt_Drv.o [1]
+Ex_ClockInit                 0x4acd  0x1f0  Code  Gb  Clock_Config.o [1]
+Ex_ErrorHandle               0x5e91    0x8  Code  Lc  main.o [1]
+Hmac_ByteInvert              0x1403   0x1c  Code  Lc  Hmac_Drv.o [1]
+Hmac_Config                  0x1925   0x94  Code  Lc  Hmac_Drv.o [1]
+Hmac_CopyCharToIntBlock
+                             0x12b5   0xb4  Code  Lc  Hmac_Drv.o [1]
+Hmac_CopyInBytes             0x1649   0x3e  Code  Lc  Hmac_Drv.o [1]
+Hmac_CurCalculationType
+                        0x2000'0005    0x1  Data  Lc  Hmac_Drv.o [1]
+Hmac_CurDataLen         0x2000'0ea0    0x4  Data  Lc  Hmac_Drv.o [1]
+Hmac_DataFormatInfoList
+                             0x6514   0x10  Data  Lc  Hmac_Drv.o [1]
+Hmac_DriverIrqHandler        0x125f   0x44  Code  Gb  Hmac_Drv.o [1]
+Hmac_ExecuteOpt              0x1369   0x4a  Code  Lc  Hmac_Drv.o [1]
+Hmac_Finish                  0x1ab1   0x72  Code  Gb  Hmac_Drv.o [1]
+Hmac_GenerateHmac            0x1b71   0x54  Code  Gb  Hmac_Drv.o [1]
+Hmac_GetOutputData           0x1b23   0x44  Code  Gb  Hmac_Drv.o [1]
+Hmac_InputEndian        0x2000'0ec3    0x1  Data  Lc  Hmac_Drv.o [1]
+Hmac_IntFlag            0x2000'0ec0    0x1  Data  Lc  Hmac_Drv.o [1]
+Hmac_IsAlignedWithInt        0x12a3   0x12  Code  Lc  Hmac_Drv.o [1]
+Hmac_IsrCb              0x2000'0e9c    0x4  Data  Lc  Hmac_Drv.o [1]
+Hmac_KeyInFlag          0x2000'0ec1    0x1  Data  Lc  Hmac_Drv.o [1]
+Hmac_KeyLenAdd          0x2000'0ec2    0x1  Data  Lc  Hmac_Drv.o [1]
+Hmac_ProcessExtKey           0x1809  0x11c  Code  Lc  Hmac_Drv.o [1]
+Hmac_ProcessKmuKey           0x17c5   0x44  Code  Lc  Hmac_Drv.o [1]
+Hmac_ProcessPadBlock         0x141f  0x160  Code  Lc  Hmac_Drv.o [1]
+Hmac_RegBfPtr                0x6dc8    0x4  Data  Lc  Hmac_Drv.o [1]
+Hmac_RegWPtr                 0x6dc4    0x4  Data  Lc  Hmac_Drv.o [1]
+Hmac_SetInputData            0x13b3   0x3a  Code  Lc  Hmac_Drv.o [1]
+Hmac_Start                   0x19b9   0x52  Code  Gb  Hmac_Drv.o [1]
+Hmac_Update                  0x1a0b   0xa6  Code  Gb  Hmac_Drv.o [1]
+Hmac_UpdateInBlock           0x13ed   0x16  Code  Lc  Hmac_Drv.o [1]
+Hmac_UpdateInBytes           0x16db   0x8c  Code  Lc  Hmac_Drv.o [1]
+Hmac_UpdateInWords           0x1687   0x54  Code  Lc  Hmac_Drv.o [1]
+Hmac_UpdateLastOneBlock
+                             0x157f   0xca  Code  Lc  Hmac_Drv.o [1]
+Hmac_WaitOpDone              0x1767   0x5e  Code  Lc  Hmac_Drv.o [1]
+I2c0_DriverIrqHandler        0x516b    0xe  Code  Gb  I2c_Drv.o [1]
+I2c1_DriverIrqHandler        0x5179    0xe  Code  Gb  I2c_Drv.o [1]
+I2c2_DriverIrqHandler        0x5187    0xe  Code  Gb  I2c_Drv.o [1]
+I2c3_DriverIrqHandler        0x5195    0xe  Code  Gb  I2c_Drv.o [1]
+I2c_IntEnableTable           0x5fe0   0x4c  Data  Lc  I2c_Drv.o [1]
+I2c_IntHandler               0x50c7   0xa4  Code  Lc  I2c_Drv.o [1]
+I2c_IsrCb               0x2000'0510  0x120  Data  Lc  I2c_Drv.o [1]
+I2c_LockRegAccess            0x50a9   0x1e  Code  Lc  I2c_Drv.o [1]
+I2c_RegBfPtr                 0x6524   0x10  Data  Lc  I2c_Drv.o [1]
+I2c_RegWPtr                  0x6534   0x10  Data  Lc  I2c_Drv.o [1]
+I2c_UnlockRegAccess          0x5073   0x36  Code  Lc  I2c_Drv.o [1]
+I2s0_DriverIrqHandler        0x4a63   0x26  Code  Gb  I2s_Drv.o [1]
+I2s1_DriverIrqHandler        0x4a89   0x26  Code  Gb  I2s_Drv.o [1]
+I2s_IntHandler               0x4917   0xbe  Code  Lc  I2s_Drv.o [1]
+I2s_IsrCbFunc           0x2000'0ad0   0x80  Data  Lc  I2s_Drv.o [1]
+I2s_LockRegAccess            0x48f5   0x22  Code  Lc  I2s_Drv.o [1]
+I2s_RegBfPtr                 0x65e8    0x8  Data  Lc  I2s_Drv.o [1]
+I2s_RegWPtr                  0x65f0    0x8  Data  Lc  I2s_Drv.o [1]
+I2s_TdmIntHandler            0x49d5   0x8e  Code  Lc  I2s_Drv.o [1]
+I2s_TdmIntMaskStatus    0x2000'0e78    0x8  Data  Lc  I2s_Drv.o [1]
+I2s_TdmIntMaskTable          0x64a0   0x14  Data  Lc  I2s_Drv.o [1]
+I2s_TdmIsrCbFunc        0x2000'0da4   0x20  Data  Lc  I2s_Drv.o [1]
+I2s_UnlockRegAccess          0x48bb   0x3a  Code  Lc  I2s_Drv.o [1]
+Is_SecurityModeEnabled       0x5c29   0x18  Code  Gb  security_config.o [1]
+Kmu_CheckKey                 0x1bf3   0xac  Code  Lc  Kmu_Drv.o [1]
+Kmu_DriverIrqHandler         0x1d4b   0x34  Code  Gb  Kmu_Drv.o [1]
+Kmu_Ecc_DriverIrqHandler
+                             0x1d7f   0x34  Code  Gb  Kmu_Drv.o [1]
+Kmu_GetErrStatus             0x1e93   0x2c  Code  Gb  Kmu_Drv.o [1]
+Kmu_IntMaskTable             0x6598    0xc  Data  Lc  Kmu_Drv.o [1]
+Kmu_IsrCb               0x2000'0e80    0x8  Data  Lc  Kmu_Drv.o [1]
+Kmu_LoadKey                  0x1db3   0xe0  Code  Gb  Kmu_Drv.o [1]
+Kmu_RegBfPtr                 0x6dd0    0x4  Data  Lc  Kmu_Drv.o [1]
+Kmu_RegWPtr                  0x6dcc    0x4  Data  Lc  Kmu_Drv.o [1]
+Kmu_Start                    0x1c9f   0x72  Code  Lc  Kmu_Drv.o [1]
+Kmu_StartWithInt             0x1d11   0x3a  Code  Lc  Kmu_Drv.o [1]
+Mcpwm0_Ch_DriverIrqHandler
+                             0x3ce3    0xa  Code  Gb  Mcpwm_Drv.o [1]
+Mcpwm0_Fault_DriverIrqHandler
+                             0x3ced    0xa  Code  Gb  Mcpwm_Drv.o [1]
+Mcpwm0_Overflow_DriverIrqHandler
+                             0x3cf7    0xa  Code  Gb  Mcpwm_Drv.o [1]
+Mcpwm0_Rlfl_DriverIrqHandler
+                             0x3d01    0xa  Code  Gb  Mcpwm_Drv.o [1]
+Mcpwm1_Ch_DriverIrqHandler
+                             0x3d0b    0xa  Code  Gb  Mcpwm_Drv.o [1]
+Mcpwm1_Fault_DriverIrqHandler
+                             0x3d15    0xa  Code  Gb  Mcpwm_Drv.o [1]
+Mcpwm1_Overflow_DriverIrqHandler
+                             0x3d1f    0xa  Code  Gb  Mcpwm_Drv.o [1]
+Mcpwm1_Rlfl_DriverIrqHandler
+                             0x3d29    0xa  Code  Gb  Mcpwm_Drv.o [1]
+Mcpwm2_Ch_DriverIrqHandler
+                             0x3d33    0xa  Code  Gb  Mcpwm_Drv.o [1]
+Mcpwm2_Fault_DriverIrqHandler
+                             0x3d3d    0xa  Code  Gb  Mcpwm_Drv.o [1]
+Mcpwm2_Overflow_DriverIrqHandler
+                             0x3d47    0xa  Code  Gb  Mcpwm_Drv.o [1]
+Mcpwm2_Rlfl_DriverIrqHandler
+                             0x3d51    0xa  Code  Gb  Mcpwm_Drv.o [1]
+McpwmIsrCbFunc          0x2000'0844   0xcc  Data  Lc  Mcpwm_Drv.o [1]
+McpwmRegPtr                  0x65a4    0xc  Data  Lc  Mcpwm_Drv.o [1]
+McpwmRegWPtr                 0x65b0    0xc  Data  Lc  Mcpwm_Drv.o [1]
+Mcpwm_ChIntHandler           0x39f9   0x88  Code  Lc  Mcpwm_Drv.o [1]
+Mcpwm_FaultIntHandler        0x3a81   0x62  Code  Lc  Mcpwm_Drv.o [1]
+Mcpwm_OverflowIntHandler
+                             0x3ae3  0x100  Code  Lc  Mcpwm_Drv.o [1]
+Mcpwm_RlflIntHandler         0x3be3  0x100  Code  Lc  Mcpwm_Drv.o [1]
+PFlash_IsrCbFunc        0x2000'0e5c    0xc  Data  Lc  Pflash_Drv.o [1]
+Pflash_CmdComplete_DriverIrqHandler
+                             0x4cc3   0x26  Code  Gb  Pflash_Drv.o [1]
+Pflash_Ecc_DriverIrqHandler
+                             0x4ce9   0x42  Code  Gb  Pflash_Drv.o [1]
+Pflash_Init                  0x4d41   0x18  Code  Gb  Pflash_Drv.o [1]
+Pflash_RegBfPtr              0x6dd4    0x4  Data  Lc  Pflash_Drv.o [1]
+Pflash_RegWPtr               0x6dd8    0x4  Data  Lc  Pflash_Drv.o [1]
+Pflash_SetWaitState          0x4d2b   0x16  Code  Gb  Pflash_Drv.o [1]
+Pkc_CheckEccStatus           0x3597   0x1e  Code  Gb  Pkc_Drv.o [1]
+Pkc_CheckNValid              0x3479   0x18  Code  Gb  Pkc_Drv.o [1]
+Pkc_ClearIntStatus           0x34b5   0x16  Code  Gb  Pkc_Drv.o [1]
+Pkc_ConfigAlgMode            0x320f   0x12  Code  Lc  Pkc_Drv.o [1]
+Pkc_ConfigRsaParameters
+                             0x3383   0x72  Code  Lc  Pkc_Drv.o [1]
+Pkc_ConfigRsaWorkMode        0x3221   0x38  Code  Lc  Pkc_Drv.o [1]
+Pkc_DriverIrqHandler         0x33f5   0x38  Code  Gb  Pkc_Drv.o [1]
+Pkc_Ecc_DriverIrqHandler
+                             0x342d   0x4c  Code  Gb  Pkc_Drv.o [1]
+Pkc_EnableMemoryAccessRecover
+                             0x32d1   0x12  Code  Lc  Pkc_Drv.o [1]
+Pkc_GetIntStatus             0x3491   0x24  Code  Gb  Pkc_Drv.o [1]
+Pkc_Init                     0x34cb   0x26  Code  Gb  Pkc_Drv.o [1]
+Pkc_IntTable                 0x617c   0x38  Data  Lc  Pkc_Drv.o [1]
+Pkc_IsrCbFuncPtr        0x2000'0d10   0x34  Data  Lc  Pkc_Drv.o [1]
+Pkc_ReadOutput               0x35b5   0x1c  Code  Gb  Pkc_Drv.o [1]
+Pkc_RegBfPtr                 0x6de0    0x4  Data  Lc  Pkc_Drv.o [1]
+Pkc_RegWPtr                  0x6ddc    0x4  Data  Lc  Pkc_Drv.o [1]
+Pkc_StartCalculationRsa
+                             0x34f1   0xa6  Code  Gb  Pkc_Drv.o [1]
+Pkc_StartCalculationRsaWithKmu
+                             0x32e3   0xa0  Code  Lc  Pkc_Drv.o [1]
+Pkc_StartOp                  0x32bf   0x12  Code  Lc  Pkc_Drv.o [1]
+Pkc_WriteExponent            0x329d   0x22  Code  Lc  Pkc_Drv.o [1]
+Pkc_WriteM                   0x327b   0x22  Code  Lc  Pkc_Drv.o [1]
+Pkc_WriteN                   0x3259   0x22  Code  Lc  Pkc_Drv.o [1]
+Pkcs1_CheckHashMode          0x2951   0x16  Code  Lc  Pkcs1.o [1]
+Pkcs1_CheckRsaNValid         0x2967   0x1e  Code  Lc  Pkcs1.o [1]
+Pkcs1_CheckStatusRsa         0x2b03   0x2a  Code  Lc  Pkcs1.o [1]
+Pkcs1_EncodeEmsaV1P5         0x29f7  0x10c  Code  Lc  Pkcs1.o [1]
+Pkcs1_EncodeEmsaV1p5GetHashId
+                             0x2985   0x72  Code  Lc  Pkcs1.o [1]
+Pkcs1_Init                   0x2f8d   0x12  Code  Gb  Pkcs1.o [1]
+Pkcs1_MainFunction           0x2f9f   0x1a  Code  Gb  Pkcs1.o [1]
+Pkcs1_ReadOutputSignV1P5
+                             0x2def   0x6a  Code  Gb  Pkcs1.o [1]
+Pkcs1_ReadOutputSignatureSp1
+                             0x2c11   0x4a  Code  Lc  Pkcs1.o [1]
+Pkcs1_ReadOutputVerificationVp1
+                             0x2d0f   0x4a  Code  Lc  Pkcs1.o [1]
+Pkcs1_ReadOutputVerifyV1P5
+                             0x2edf   0xae  Code  Gb  Pkcs1.o [1]
+Pkcs1_RsaJobInfo        0x2000'0ebc    0x2  Data  Lc  Pkcs1.o [1]
+Pkcs1_StartCalculateSignV1P5
+                             0x2d5d   0x92  Code  Gb  Pkcs1.o [1]
+Pkcs1_StartCalculateSignatureSp1
+                             0x2b35   0xd6  Code  Lc  Pkcs1.o [1]
+Pkcs1_StartCalculateVerificationVp1
+                             0x2c5b   0xb4  Code  Lc  Pkcs1.o [1]
+Pkcs1_StartCalculateVerifyV1P5
+                             0x2e59   0x86  Code  Gb  Pkcs1.o [1]
+PmuIntMaskStatus        0x2000'0000    0x4  Data  Lc  Pmu_Drv.o [1]
+Pmu_DriverIrqHandler         0x5929   0x58  Code  Gb  Pmu_Drv.o [1]
+Pmu_IntStatusTable           0x65bc    0xc  Data  Lc  Pmu_Drv.o [1]
+Pmu_IsrCallback         0x2000'0e88    0x8  Data  Lc  Pmu_Drv.o [1]
+Pmu_LockRegAccess            0x590f   0x1a  Code  Lc  Pmu_Drv.o [1]
+Pmu_RegBfPtr                 0x6de4    0x4  Data  Lc  Pmu_Drv.o [1]
+Pmu_RegWPtr                  0x6de8    0x4  Data  Lc  Pmu_Drv.o [1]
+Pmu_UnlockRegAccess          0x58eb   0x24  Code  Lc  Pmu_Drv.o [1]
+PortA_DriverIrqHandler       0x5b51    0xa  Code  Gb  Gpio_Drv.o [1]
+PortB_DriverIrqHandler       0x5b5b    0xa  Code  Gb  Gpio_Drv.o [1]
+PortC_DriverIrqHandler       0x5b65    0xa  Code  Gb  Gpio_Drv.o [1]
+PortD_DriverIrqHandler       0x5b6f    0xa  Code  Gb  Gpio_Drv.o [1]
+PortE_DriverIrqHandler       0x5b79    0xa  Code  Gb  Gpio_Drv.o [1]
+Port_IntHandler              0x5af3   0x5e  Code  Lc  Gpio_Drv.o [1]
+Port_IsrCbFun           0x2000'0e98    0x4  Data  Lc  Gpio_Drv.o [1]
+Port_RegPtr                  0x6478   0x14  Data  Lc  Gpio_Drv.o [1]
+Region$$Table$$Base          0x62d4          --   Gb  - Linker created -
+Region$$Table$$Limit         0x630c          --   Gb  - Linker created -
+Reset_Handler                0x581d         Code  Wk  Z20K148MS_Startup.o [1]
+Rtc_Alarm_DriverIrqHandler
+                             0x53f9    0xc  Code  Gb  Rtc_Drv.o [1]
+Rtc_IntHandler               0x5365   0x94  Code  Lc  Rtc_Drv.o [1]
+Rtc_IntMaskStatus       0x2000'0ea4    0x4  Data  Lc  Rtc_Drv.o [1]
+Rtc_IntStatusTable           0x64f0   0x14  Data  Lc  Rtc_Drv.o [1]
+Rtc_IsrCb               0x2000'0e18   0x10  Data  Lc  Rtc_Drv.o [1]
+Rtc_LockRegAccess            0x5323   0x1a  Code  Lc  Rtc_Drv.o [1]
+Rtc_RegBfPtr                 0x6df0    0x4  Data  Lc  Rtc_Drv.o [1]
+Rtc_RegWPtr                  0x6dec    0x4  Data  Lc  Rtc_Drv.o [1]
+Rtc_Second_DriverIrqHandler
+                             0x5405    0xc  Code  Gb  Rtc_Drv.o [1]
+Rtc_UnlockRegAccess          0x52ff   0x24  Code  Lc  Rtc_Drv.o [1]
+Rtc_WriteCsrReg              0x533d   0x28  Code  Lc  Rtc_Drv.o [1]
+Scc_DriverIrqHandler         0x1f65   0xd8  Code  Gb  Clk_Drv.o [1]
+Scm_CacheErr_DriverIrqHandler
+                             0x5805    0x8  Code  Gb  Scm_Drv.o [1]
+Scm_FpuErr_DriverIrqHandler
+                             0x57fd    0x8  Code  Gb  Scm_Drv.o [1]
+Scm_IntHandler               0x573d   0xc0  Code  Lc  Scm_Drv.o [1]
+Scm_IntMaskStatus       0x2000'0ea8    0x4  Data  Lc  Scm_Drv.o [1]
+Scm_IntStatusTable           0x6268   0x24  Data  Lc  Scm_Drv.o [1]
+Scm_IsrCbFunc           0x2000'0dc4   0x20  Data  Lc  Scm_Drv.o [1]
+Scm_RegWPtr                  0x6df4    0x4  Data  Lc  Scm_Drv.o [1]
+Sent0_DriverIrqHandler       0x54db   0x22  Code  Gb  Sent_Drv.o [1]
+Sent1_DriverIrqHandler       0x54fd   0x22  Code  Gb  Sent_Drv.o [1]
+Sent_IntHandler              0x542f   0x70  Code  Lc  Sent_Drv.o [1]
+Sent_IsrCb              0x2000'0cd4   0x3c  Data  Lc  Sent_Drv.o [1]
+Sent_RegBfPtr                0x65f8    0x8  Data  Lc  Sent_Drv.o [1]
+Sent_RegWPtr                 0x6600    0x8  Data  Lc  Sent_Drv.o [1]
+Sent_TscoIntHandler          0x549f   0x3c  Code  Lc  Sent_Drv.o [1]
+Sent_TscoIsrCb          0x2000'0eac    0x4  Data  Lc  Sent_Drv.o [1]
+Seru_ChErrCbFunc        0x2000'0b50   0x60  Data  Lc  Seru_Drv.o [1]
+Seru_ChErrHandler            0x5cfb   0x3c  Code  Lc  Seru_Drv.o [1]
+Seru_ChErr_DriverIrqHandler
+                             0x5d43    0xc  Code  Gb  Seru_Drv.o [1]
+Seru_PErrCbFunc         0x2000'0eb0    0x4  Data  Lc  Seru_Drv.o [1]
+Seru_ParityErrHandler        0x5ce3   0x18  Code  Lc  Seru_Drv.o [1]
+Seru_ParityErr_DriverIrqHandler
+                             0x5d37    0xc  Code  Gb  Seru_Drv.o [1]
+Seru_RegWPtr                 0x6df8    0x4  Data  Lc  Seru_Drv.o [1]
+Spi0_Eoj_DriverIrqHandler
+                             0x3827    0xe  Code  Gb  Spi_Drv.o [1]
+Spi0_Err_DriverIrqHandler
+                             0x3835    0xe  Code  Gb  Spi_Drv.o [1]
+Spi0_Rxaf_DriverIrqHandler
+                             0x380b    0xe  Code  Gb  Spi_Drv.o [1]
+Spi0_Rxu_DriverIrqHandler
+                             0x3819    0xe  Code  Gb  Spi_Drv.o [1]
+Spi0_Txae_DriverIrqHandler
+                             0x37ef    0xe  Code  Gb  Spi_Drv.o [1]
+Spi0_Txo_DriverIrqHandler
+                             0x37fd    0xe  Code  Gb  Spi_Drv.o [1]
+Spi1_Eoj_DriverIrqHandler
+                             0x387b    0xe  Code  Gb  Spi_Drv.o [1]
+Spi1_Err_DriverIrqHandler
+                             0x3889    0xe  Code  Gb  Spi_Drv.o [1]
+Spi1_Rxaf_DriverIrqHandler
+                             0x385f    0xe  Code  Gb  Spi_Drv.o [1]
+Spi1_Rxu_DriverIrqHandler
+                             0x386d    0xe  Code  Gb  Spi_Drv.o [1]
+Spi1_Txae_DriverIrqHandler
+                             0x3843    0xe  Code  Gb  Spi_Drv.o [1]
+Spi1_Txo_DriverIrqHandler
+                             0x3851    0xe  Code  Gb  Spi_Drv.o [1]
+Spi2_Eoj_DriverIrqHandler
+                             0x38cf    0xe  Code  Gb  Spi_Drv.o [1]
+Spi2_Err_DriverIrqHandler
+                             0x38dd    0xe  Code  Gb  Spi_Drv.o [1]
+Spi2_Rxaf_DriverIrqHandler
+                             0x38b3    0xe  Code  Gb  Spi_Drv.o [1]
+Spi2_Rxu_DriverIrqHandler
+                             0x38c1    0xe  Code  Gb  Spi_Drv.o [1]
+Spi2_Txae_DriverIrqHandler
+                             0x3897    0xe  Code  Gb  Spi_Drv.o [1]
+Spi2_Txo_DriverIrqHandler
+                             0x38a5    0xe  Code  Gb  Spi_Drv.o [1]
+Spi3_Eoj_DriverIrqHandler
+                             0x3923    0xe  Code  Gb  Spi_Drv.o [1]
+Spi3_Err_DriverIrqHandler
+                             0x3931    0xe  Code  Gb  Spi_Drv.o [1]
+Spi3_Rxaf_DriverIrqHandler
+                             0x3907    0xe  Code  Gb  Spi_Drv.o [1]
+Spi3_Rxu_DriverIrqHandler
+                             0x3915    0xe  Code  Gb  Spi_Drv.o [1]
+Spi3_Txae_DriverIrqHandler
+                             0x38eb    0xe  Code  Gb  Spi_Drv.o [1]
+Spi3_Txo_DriverIrqHandler
+                             0x38f9    0xe  Code  Gb  Spi_Drv.o [1]
+Spi4_Eoj_DriverIrqHandler
+                             0x3977    0xe  Code  Gb  Spi_Drv.o [1]
+Spi4_Err_DriverIrqHandler
+                             0x3985    0xe  Code  Gb  Spi_Drv.o [1]
+Spi4_Rxaf_DriverIrqHandler
+                             0x395b    0xe  Code  Gb  Spi_Drv.o [1]
+Spi4_Rxu_DriverIrqHandler
+                             0x3969    0xe  Code  Gb  Spi_Drv.o [1]
+Spi4_Txae_DriverIrqHandler
+                             0x393f    0xe  Code  Gb  Spi_Drv.o [1]
+Spi4_Txo_DriverIrqHandler
+                             0x394d    0xe  Code  Gb  Spi_Drv.o [1]
+Spi5_Eoj_DriverIrqHandler
+                             0x39cb    0xe  Code  Gb  Spi_Drv.o [1]
+Spi5_Err_DriverIrqHandler
+                             0x39d9    0xe  Code  Gb  Spi_Drv.o [1]
+Spi5_Rxaf_DriverIrqHandler
+                             0x39af    0xe  Code  Gb  Spi_Drv.o [1]
+Spi5_Rxu_DriverIrqHandler
+                             0x39bd    0xe  Code  Gb  Spi_Drv.o [1]
+Spi5_Txae_DriverIrqHandler
+                             0x3993    0xe  Code  Gb  Spi_Drv.o [1]
+Spi5_Txo_DriverIrqHandler
+                             0x39a1    0xe  Code  Gb  Spi_Drv.o [1]
+Spi_Eoj_IntHandler           0x3735   0x5e  Code  Lc  Spi_Drv.o [1]
+Spi_Err_IntHandler           0x3793   0x5c  Code  Lc  Spi_Drv.o [1]
+Spi_IsrCb               0x2000'09c0   0x90  Data  Lc  Spi_Drv.o [1]
+Spi_RegBfPtr                 0x63d8   0x18  Data  Lc  Spi_Drv.o [1]
+Spi_RegWPtr                  0x63f0   0x18  Data  Lc  Spi_Drv.o [1]
+Spi_Rxaf_IntHandler          0x368d   0x4a  Code  Lc  Spi_Drv.o [1]
+Spi_Rxu_IntHandler           0x36d7   0x5e  Code  Lc  Spi_Drv.o [1]
+Spi_StatusClearTable         0x602c   0x48  Data  Lc  Spi_Drv.o [1]
+Spi_Txae_IntHandler          0x35ef   0x40  Code  Lc  Spi_Drv.o [1]
+Spi_Txo_IntHandler           0x362f   0x5e  Code  Lc  Spi_Drv.o [1]
+Srmc_DriverIrqHandler        0x6379   0x14  Code  Gb  Srmc_Drv.o [1]
+Srmc_IsrCbFunc          0x2000'0eb4    0x4  Data  Lc  Srmc_Drv.o [1]
+Stim_Ch0_DriverIrqHandler
+                             0x5a03    0xe  Code  Gb  Stim_Drv.o [1]
+Stim_Ch1_DriverIrqHandler
+                             0x5a11    0xe  Code  Gb  Stim_Drv.o [1]
+Stim_Ch2_DriverIrqHandler
+                             0x5a1f    0xe  Code  Gb  Stim_Drv.o [1]
+Stim_Ch3_DriverIrqHandler
+                             0x5a2d    0xe  Code  Gb  Stim_Drv.o [1]
+Stim_IntHandler              0x599f   0x64  Code  Lc  Stim_Drv.o [1]
+Stim_IsrCb              0x2000'0e28   0x10  Data  Lc  Stim_Drv.o [1]
+Stim_RegBfPtr                0x6dfc    0x4  Data  Lc  Stim_Drv.o [1]
+Sysctrl_DisableModule        0x4ea7   0x38  Code  Gb  Sysctrl_Drv.o [1]
+Sysctrl_EnableModule         0x4e6d   0x3a  Code  Gb  Sysctrl_Drv.o [1]
+Sysctrl_LockRegAccess        0x4e4b   0x22  Code  Lc  Sysctrl_Drv.o [1]
+Sysctrl_UnlockRegAccess
+                             0x4e21   0x2a  Code  Lc  Sysctrl_Drv.o [1]
+Tdg0_Err_DriverIrqHandler
+                             0x55e1    0xe  Code  Gb  Tdg_Drv.o [1]
+Tdg0_Tco_DriverIrqHandler
+                             0x55d3    0xe  Code  Gb  Tdg_Drv.o [1]
+Tdg1_Err_DriverIrqHandler
+                             0x55fd    0xe  Code  Gb  Tdg_Drv.o [1]
+Tdg1_Tco_DriverIrqHandler
+                             0x55ef    0xe  Code  Gb  Tdg_Drv.o [1]
+Tdg2_Err_DriverIrqHandler
+                             0x5619    0xe  Code  Gb  Tdg_Drv.o [1]
+Tdg2_Tco_DriverIrqHandler
+                             0x560b    0xe  Code  Gb  Tdg_Drv.o [1]
+Tdg_ErrIntHandler            0x558d   0x46  Code  Lc  Tdg_Drv.o [1]
+Tdg_IntMaskTable             0x628c   0x24  Data  Lc  Tdg_Drv.o [1]
+Tdg_IsrCbFunc           0x2000'0bb0   0x60  Data  Lc  Tdg_Drv.o [1]
+Tdg_RegWPtr                  0x65c8    0xc  Data  Lc  Tdg_Drv.o [1]
+Tdg_TcoIntHandler            0x5537   0x56  Code  Lc  Tdg_Drv.o [1]
+Test_IsSecurityMode          0x5c21    0x8  Code  Gb  test.o [1]
+Test_RsaSignVerify           0x5b8d   0x80  Code  Gb  test.o [1]
+Test_RsaSignVerify::hash
+                        0x2000'0de4   0x20  Data  Lc  test.o [1]
+Test_RsaSignVerify::rsa_e
+                             0x6e00    0x4  Data  Lc  test.o [1]
+Test_RsaSignVerify::rsa_n
+                             0x5634  0x100  Data  Lc  test.o [1]
+Test_RsaSignVerify::sig
+                        0x2000'0744  0x100  Data  Lc  test.o [1]
+Test_RsaSignVerify::testData
+                             0x6350   0x20  Data  Lc  test.o [1]
+Tim0_Ch_DriverIrqHandler
+                             0x45ab    0xe  Code  Gb  Tim_Drv.o [1]
+Tim0_Fault_DriverIrqHandler
+                             0x45b9    0xe  Code  Gb  Tim_Drv.o [1]
+Tim0_Overflow_DriverIrqHandler
+                             0x45c7    0xe  Code  Gb  Tim_Drv.o [1]
+Tim0_Rlfl_DriverIrqHandler
+                             0x45d5    0xe  Code  Gb  Tim_Drv.o [1]
+Tim1_Ch_DriverIrqHandler
+                             0x45e3    0xe  Code  Gb  Tim_Drv.o [1]
+Tim1_Fault_DriverIrqHandler
+                             0x45f1    0xe  Code  Gb  Tim_Drv.o [1]
+Tim1_Overflow_DriverIrqHandler
+                             0x45ff    0xe  Code  Gb  Tim_Drv.o [1]
+Tim1_Rlfl_DriverIrqHandler
+                             0x460d    0xe  Code  Gb  Tim_Drv.o [1]
+Tim2_Ch_DriverIrqHandler
+                             0x461b    0xe  Code  Gb  Tim_Drv.o [1]
+Tim2_Fault_DriverIrqHandler
+                             0x4629    0xe  Code  Gb  Tim_Drv.o [1]
+Tim2_Overflow_DriverIrqHandler
+                             0x4637    0xe  Code  Gb  Tim_Drv.o [1]
+Tim2_Rlfl_DriverIrqHandler
+                             0x4645    0xe  Code  Gb  Tim_Drv.o [1]
+Tim3_Ch_DriverIrqHandler
+                             0x4653    0xe  Code  Gb  Tim_Drv.o [1]
+Tim3_Fault_DriverIrqHandler
+                             0x4661    0xe  Code  Gb  Tim_Drv.o [1]
+Tim3_Overflow_DriverIrqHandler
+                             0x466f    0xe  Code  Gb  Tim_Drv.o [1]
+Tim3_Rlfl_DriverIrqHandler
+                             0x467d    0xe  Code  Gb  Tim_Drv.o [1]
+TimIsrCbFunc            0x2000'0910   0xb0  Data  Lc  Tim_Drv.o [1]
+Tim_ChIntHandler             0x443b   0x8c  Code  Lc  Tim_Drv.o [1]
+Tim_FaultIntHandler          0x44c7   0x40  Code  Lc  Tim_Drv.o [1]
+Tim_OverflowIntHandler       0x4507   0x52  Code  Lc  Tim_Drv.o [1]
+Tim_RegBfPtr                 0x6544   0x10  Data  Lc  Tim_Drv.o [1]
+Tim_RegWPtr                  0x6554   0x10  Data  Lc  Tim_Drv.o [1]
+Tim_RlflIntHandler           0x4559   0x52  Code  Lc  Tim_Drv.o [1]
+Trng_DriverIrqHandler        0x5ef7   0x40  Code  Gb  Trng_Drv.o [1]
+Trng_IntBitMask              0x6408   0x18  Data  Lc  Trng_Drv.o [1]
+Trng_IsrCallbackPtr     0x2000'0e04   0x14  Data  Lc  Trng_Drv.o [1]
+Trng_RegWPtr                 0x6e04    0x4  Data  Lc  Trng_Drv.o [1]
+Uart0_DriverIrqHandler       0x40a5    0xa  Code  Gb  Uart_Drv.o [1]
+Uart1_DriverIrqHandler       0x40af    0xa  Code  Gb  Uart_Drv.o [1]
+Uart2_DriverIrqHandler       0x40b9    0xa  Code  Gb  Uart_Drv.o [1]
+Uart3_DriverIrqHandler       0x40c3    0xa  Code  Gb  Uart_Drv.o [1]
+Uart4_DriverIrqHandler       0x40cd    0xa  Code  Gb  Uart_Drv.o [1]
+Uart5_DriverIrqHandler       0x40d7    0xa  Code  Gb  Uart_Drv.o [1]
+Uart_AsyncHandle             0x3fbf   0x3c  Code  Lc  Uart_Drv.o [1]
+Uart_BydetHandle             0x3e6b   0x38  Code  Lc  Uart_Drv.o [1]
+Uart_CanInterruptStatusTable
+                             0x6608    0x8  Data  Lc  Uart_Drv.o [1]
+Uart_CanOpErrHandle          0x403b   0x2a  Code  Lc  Uart_Drv.o [1]
+Uart_CanOpSuccHandle         0x3ffb   0x40  Code  Lc  Uart_Drv.o [1]
+Uart_DefaultHandle           0x4065    0x2  Code  Lc  Uart_Drv.o [1]
+Uart_IntHandler              0x4067   0x26  Code  Lc  Uart_Drv.o [1]
+Uart_IntHandler::Uart_HandlerFuncPtr
+                             0x613c   0x40  Data  Lc  Uart_Drv.o [1]
+Uart_IsrCbFunc          0x2000'03a8  0x168  Data  Lc  Uart_Drv.o [1]
+Uart_LinErrorHandle          0x3f5d   0x2a  Code  Lc  Uart_Drv.o [1]
+Uart_LinHeaderDoneHandle
+                             0x3ea3   0x3e  Code  Lc  Uart_Drv.o [1]
+Uart_LinInterruptStatusTable
+                             0x6564   0x10  Data  Lc  Uart_Drv.o [1]
+Uart_LinResponseDoneHandle
+                             0x3f1f   0x3e  Code  Lc  Uart_Drv.o [1]
+Uart_LinWakeUpDoneHandle
+                             0x3ee1   0x3e  Code  Lc  Uart_Drv.o [1]
+Uart_LsiHandle               0x3e2f   0x3c  Code  Lc  Uart_Drv.o [1]
+Uart_ModemHandle             0x3d6d   0x38  Code  Lc  Uart_Drv.o [1]
+Uart_RbfiHandle              0x3e0b   0x24  Code  Lc  Uart_Drv.o [1]
+Uart_RcvrtoHandle            0x3f87   0x38  Code  Lc  Uart_Drv.o [1]
+Uart_RegBfPtr                0x6420   0x18  Data  Lc  Uart_Drv.o [1]
+Uart_RegWPtr                 0x6438   0x18  Data  Lc  Uart_Drv.o [1]
+Uart_ThrEmptyHandle          0x3da5   0x66  Code  Lc  Uart_Drv.o [1]
+Wdog_DriverIrqHandler        0x5c79   0x44  Code  Gb  Wdog_Drv.o [1]
+Wdog_IntFlagMaskTable        0x6610    0x8  Data  Lc  Wdog_Drv.o [1]
+Wdog_IsrCb              0x2000'0eb8    0x4  Data  Lc  Wdog_Drv.o [1]
+Wdog_Refresh                 0x5cbd    0x8  Code  Gb  Wdog_Drv.o [1]
+Wdog_RefreshCount       0x1ffe'001d   0x18  Code  Lc  Wdog_Drv.o [1]
+Wdog_RegWPtr                 0x6e08    0x4  Data  Lc  Wdog_Drv.o [1]
+Wdog_ResetCount         0x1ffe'0001   0x10  Code  Lc  Wdog_Drv.o [1]
+Wdog_UnlockConfig            0x5c69   0x10  Code  Lc  Wdog_Drv.o [1]
+Xspi_DriverIrqHandler        0x5daf    0xc  Code  Gb  Xspi_Drv.o [1]
+Xspi_InterruptMaskTable
+                             0x6074   0x44  Data  Lc  Xspi_Drv.o [1]
+Xspi_IrqHandler              0x5d63   0x4c  Code  Lc  Xspi_Drv.o [1]
+Xspi_IsrCbFunc          0x2000'0c94   0x40  Data  Lc  Xspi_Drv.o [1]
+Xspi_RegWPtr                 0x6e0c    0x4  Data  Lc  Xspi_Drv.o [1]
+__RAM_END {Abs}         0x2001'ffff         Data  Gb  <internal module>
+__RAM_START {Abs}       0x1ffe'0000         Data  Gb  <internal module>
+__Vectors_End                 0x400         Data  Gb  Z20K148MS_Startup.o [1]
+__Vectors_Size {Abs}          0x400          --   Gb  Z20K148MS_Startup.o [1]
+__aeabi_ldiv0                0x294d         Code  Gb  I64DivZer.o [4]
+__aeabi_llsl                 0x26f9         Code  Gb  I64Shl.o [4]
+__aeabi_memclr4              0x1be5         Code  Gb  ABImemclr4.o [4]
+__aeabi_memcpy4              0x1199         Code  Gb  ABImemcpy.o [4]
+__aeabi_memcpy8              0x1199         Code  Gb  ABImemcpy.o [4]
+__aeabi_uldivmod             0x271d         Code  Gb  I64DivMod.o [4]
+__cmain                      0x6391         Code  Gb  cmain.o [4]
+__exit                       0x63c5   0x14  Code  Gb  exit.o [5]
+__iar_Memset4_word           0x1ed9         Code  Gb  ABImemset48.o [4]
+__iar_Memset8_word           0x1ed9         Code  Gb  ABImemset48.o [4]
+__iar_copy_init3             0x6215   0x2c  Code  Gb  copy_init3.o [4]
+__iar_data_init3             0x6241   0x28  Code  Gb  data_init.o [4]
+__iar_init_vfp               0x62b1         Code  Gb  fpinit_M.o [3]
+__iar_program_start          0x65d5         Code  Gb  cstartup_M.o [4]
+__iar_zero_init3             0x121f   0x3a  Code  Gb  zero_init3.o [4]
+__low_level_init             0x63af    0x4  Code  Gb  low_level_init.o [2]
+__vector_table                  0x0         Data  Gb  Z20K148MS_Startup.o [1]
+_call_main                   0x639d         Code  Gb  cmain.o [4]
+_exit                        0x63b9         Code  Gb  cexit.o [4]
+_main                        0x63ab         Code  Gb  cmain.o [4]
+exit                         0x63b3    0x4  Code  Gb  exit.o [2]
+main                         0x5e99   0x56  Code  Gb  main.o [1]
+s_shaBuffer             0x2000'0c54   0x40  Data  Lc  crypto.o [1]
+s_shaBufferLen          0x2000'0e90    0x4  Data  Lc  crypto.o [1]
+s_shaStarted            0x2000'0ebf    0x1  Data  Lc  crypto.o [1]
+
+
+[1] = C:\Users\shish\Desktop\zxsdk\hello_world\IARProject\Z20K148MS\Debug\Obj
+[2] = dl7M_tlf.a
+[3] = m7M_tls.a
+[4] = rt7M_tl.a
+[5] = shb_l.a
+
+  26 328 bytes of readonly  code memory
+      52 bytes of readwrite code memory
+   1 852 bytes of readonly  data memory
+   7 874 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
